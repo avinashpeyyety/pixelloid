@@ -50,6 +50,8 @@ Common suffix for every prompt: `pencil and ink line art, children's book sketch
 - **Aurangzeb** (Ep02): dignified, distant emperor; white-grey beard, plain white jama; never a caricature.
 - **Hiroji Farzand** (Ep02): Shivaji's loyal companion, similar build, short beard, ring on right hand.
 - **Madari Mehtar** (Ep02): young helper (~15), cheerful, plain kurta and head-wrap.
+- **Hiroji Indulkar** (Ep03): Shivaji's master fort architect (~late 40s in 1664); calm, thoughtful craftsman, grey-streaked moustache & short beard, modest pagadi, cotton angarkha, carries rolled fort scroll and wooden compass.
+- **Konkan mason** (Ep03): cheerful coastal stonecutter (~30); sturdy sun-weathered build, bright friendly grin, cloth head-wrap, mallet and chisel.
 - **Mavla soldiers** (background): simple silhouettes, pheta, shields, rope coils.
 - **The ghorpad (monitor lizard)** — legend only: gentle, cartoon-friendly lizard named *Yashwanti* in the legend.
 
@@ -58,3 +60,4 @@ Common suffix for every prompt: `pencil and ink line art, children's book sketch
 |---|-------|--------|
 | 01 | **Sinhagad** — the capture of Kondhana, Feb 1670 | Published 2026-10-28 (Kokoro narration — Orion remaster queued, awaiting approval) |
 | 02 | **Escape from Agra** — 1666 | Script draft + Orion narration ready; keyframes pending SuperGrok; script & contact-sheet review pending |
+| 03 | **Sindhudurg: The Fort in the Sea** — 1664–1667 | Published 2026-11-19 (`ep03-sindhudurg.mp4`, ~3:20, Orion narration) |

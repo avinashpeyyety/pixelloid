@@ -1,9 +1,16 @@
+<!--
+  SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+  Required Notice: Copyright © 2026 Avinash Peyyety (https://avinashpeyyety.github.io/pixelloid/)
+  Free for non-commercial use. Commercial use or paywalls strictly prohibited.
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Pixelloid — interactive shows</title>
+  <meta name="author" content="Avinash Peyyety" />
+  <link rel="canonical" href="https://avinashpeyyety.github.io/pixelloid/" />
   <meta name="description" content="Pixelloid: kids-grok, Chocolate Dance School, Cosmos, Mahābhārata, Shivaji, and Mārkaṇḍeya Purāṇa" />
   <style>
     :root {
@@ -167,5 +174,27 @@
       <a href="https://github.com/avinashpeyyety/pixelloid">github.com/avinashpeyyety/pixelloid</a>
     </footer>
   </div>
+
+  <footer style="margin:18px auto 10px;padding:8px 12px;text-align:center;font:500 11.5px/1.4 system-ui,sans-serif;opacity:0.72;letter-spacing:0.02em;">
+    Created by <strong>Avinash Peyyety</strong> · Free &amp; Non-Commercial
+    (<a href="https://polyformproject.org/licenses/noncommercial/1.0.0" target="_blank" rel="noreferrer" style="color:inherit;">PolyForm Noncommercial 1.0.0</a>) ·
+    Official: <a href="https://avinashpeyyety.github.io/pixelloid/" style="color:inherit;">avinashpeyyety.github.io/pixelloid</a>
+  </footer>
+  <script>
+    (function () {
+      var OFFICIAL = "https://avinashpeyyety.github.io/pixelloid/";
+      var h = (location.hostname || "").toLowerCase();
+      var ok = !h || h === "avinashpeyyety.github.io" || h === "localhost" || h === "127.0.0.1";
+      var framed = false;
+      try { framed = window.top !== window.self; } catch (e) { framed = true; }
+      if (framed) { try { window.top.location.href = OFFICIAL; } catch (e) {} }
+      if (!ok || framed) {
+        var b = document.createElement("div");
+        b.style.cssText = "position:fixed;top:0;left:0;right:0;z-index:99999;background:#0c0e16;color:#eef1f7;font:600 12px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px;border-bottom:1px solid #d49b4b;";
+        b.innerHTML = "Unofficial mirror or embed — the free official version of Pixelloid by Avinash Peyyety is at <a href=\"" + OFFICIAL + "\" target=\"_top\" style=\"color:#ffd27d;text-decoration:underline;\">" + OFFICIAL + "</a>";
+        document.body.prepend(b);
+      }
+    })();
+  </script>
 </body>
 </html>

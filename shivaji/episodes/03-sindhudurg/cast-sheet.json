@@ -1,0 +1,21 @@
+{
+  "episode": "03-sindhudurg",
+  "cast": [
+    "shivaji",
+    "hiroji-indulkar",
+    "konkan-mason",
+    "builders",
+    "sailors"
+  ],
+  "locks_reused": {
+    "shivaji": "../01-sinhagad/chars/shivaji.png"
+  },
+  "locks_new": {
+    "hiroji-indulkar": "chars/hiroji-indulkar.png",
+    "konkan-mason": "chars/konkan-mason.png"
+  },
+  "status": "published",
+  "images_generated": true,
+  "image_backend": "antigravity-image-generator (approved by Avinash 2026-11-18)",
+  "narrator": "orion"
+}

@@ -10,16 +10,9 @@
 - **Unpublished until gates pass.** An episode's registry `status` stays `planned` (renders "Coming soon", no link) until GATE C (`stills_review --require` + `RR-gateC-visual.md`) and GATE D install PASS. Do not touch `mahabharata/` or `shivaji/` from Markandeya work.
 
 ## Now
-- [ ] **Ep 01 *The King and the Merchant*** — branch `studio/markandeya-ep01` (not merged, not deployed).
-  - [x] Scaffold (registry, landing, player, tools, hub card), episode plan, series character locks
-  - [x] Script + GATE D dialogue PASS · plate bible + GATE A/B PASS · prompt pack (15 images)
-  - [x] Orion narration orion-00…08 (78.94 s; `logic-reviews/RR-tts-orion.md`) · raga Puriya Dhanashri
-  - [x] Stills: 15 images generated on grok.com (SuperGrok consumer) and imported 2026-11-03 (`--allow-watermark`: C2PA APP11 only, corners clean). 14/15 pass the eye-check.
-  - [ ] **GATE C: FAIL (2026-11-03): `stills/_locks/suratha.jpg` has blood-like red drips on the dhoti under the sword hand.** Removed from the stills tree. Plates and poster are clean. Fix: Chief does an Imagine *edit* of the existing `lock-suratha.jpg` (prompt in `logic-reviews/RR-gateC-visual.md` § Fix), drops it in the inbox, then runs `import_consumer_stills.py 01-king-and-merchant --allow-watermark --force` → `stills_review --require` → zoom-check → flip RR-gateC to PASS.
-  - [ ] Thumbs: `python3 tools/make_thumbs.py episodes/01-king-and-merchant`
-  - [ ] GATE D install: `python3 tools/install_review.py episodes/01-king-and-merchant --report`
-  - [ ] Ship: flip Ep01 `status: "live"` in `js/episodes.js`, bump `?v=` tags, merge to `main` (Pages deploys on push to main)
-- [ ] Ep 02 *Madhu and Kaitabha* — next week (needs Vishnu yoga-nidra, Brahma, Madhu+Kaitabha locks; Devi still formless as Yoga-nidra light)
+- [x] **Ep 01 *The King and the Merchant*** — shipped & **LIVE** (`2026-11-03`, `js/episodes.js` `status: "live"`, `suratha.jpg` fixed, GATE C + install PASS, Orion narration `orion-00…08`, raga *Puriya Dhanashri*).
+- [ ] **Ep 02 *Madhu and Kaitabha*** — next weekly sprint (needs `vishnu_yoganidra`, `brahma`, `madhu_kaitabha` locks; Devi still formless as Yoga-nidra light; raga *Malkauns*).
+- [ ] Pipeline tools added (`run_episode.py`, `retime_beats.py`, `optimize_stills.py`, `export_video.py`, `tools/tests/`).
 
 ## Done
-- [x] 2026-11-03 Series scaffold + Ep01 pre-stills (Orion probe OK: HTTP 200, 3.24 s)
+- [x] 2026-11-03 Series scaffold + Ep 01 *The King and the Merchant* shipped live (1728×1152, Orion narration, raga Puriya Dhanashri)

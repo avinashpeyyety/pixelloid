@@ -12,10 +12,18 @@
   <meta property="og:title" content="Mārkaṇḍeya Purāṇa — Devī Māhātmyam" />
   <meta property="og:description" content="The Devī Māhātmyam as animated purāṇa, one episode a week. Built in Grok Bot › Grok Build › Grok Imagine › Grok Voice." />
   <meta property="og:url" content="https://avinashpeyyety.github.io/pixelloid/markandeya/" />
+  <meta property="og:image" content="https://avinashpeyyety.github.io/pixelloid/markandeya/episodes/01-king-and-merchant/stills/poster.jpg" />
+  <meta property="og:image:width" content="1728" />
+  <meta property="og:image:height" content="1152" />
+  <meta property="og:image:alt" content="Mārkaṇḍeya Purāṇa — Episode 01: The King and the Merchant at Sage Medhas's forest hermitage" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mārkaṇḍeya Purāṇa — Devī Māhātmyam" />
+  <meta name="twitter:description" content="The Devī Māhātmyam as animated purāṇa — narrated by Orion with classical Hindustani ragas." />
+  <meta name="twitter:image" content="https://avinashpeyyety.github.io/pixelloid/markandeya/episodes/01-king-and-merchant/stills/poster.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=mp01-live-20261103" />
+  <link rel="stylesheet" href="css/styles.css?v=mp01-enrich-20261207" />
 </head>
 <body class="landing">
   <div class="landing-bg" aria-hidden="true"></div>
@@ -36,16 +44,27 @@
       </a>
       <p class="eyebrow" id="hero-soon" hidden>First episode coming soon</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" id="hero-play" href="play.html?ep=01" hidden>Play Episode 01</a>
-        <a class="btn btn-ghost" href="#episodes">All episodes</a>
+        <a class="btn btn-primary" id="hero-play" href="play.html?ep=01&auto=1" hidden>Play Episode 01</a>
+        <a class="btn btn-ghost" href="#episodes">All 13 episodes</a>
+        <a class="btn btn-ghost" href="#cast">Cast &amp; locks</a>
       </div>
+      <p class="watch-progress" id="watch-progress"></p>
     </header>
 
     <section id="episodes">
-      <p class="section-label">Episodes</p>
-      <div class="ep-grid" id="ep-grid">
+      <div class="section-head-row">
+        <p class="section-label">Episodes by Charitra</p>
+        <div class="arc-filters" id="arc-filters" role="tablist" aria-label="Filter by Charitra"></div>
+      </div>
+      <div id="ep-grid">
         <!-- filled by js/landing.js -->
       </div>
+    </section>
+
+    <section id="cast" class="cast-section">
+      <p class="section-label">Unlocked Character Locks</p>
+      <p class="cast-sub">Canonical illustrated portraits locked across the Devī Māhātmyam arc — more unlock as weekly episodes ship.</p>
+      <div class="cast-grid" id="cast-gallery"></div>
     </section>
 
     <footer class="landing-foot">
@@ -58,6 +77,6 @@
     </footer>
   </div>
 
-  <script type="module" src="js/landing.js?v=mp01-live-20261103"></script>
+  <script type="module" src="js/landing.js?v=mp01-enrich-20261207"></script>
 </body>
 </html>

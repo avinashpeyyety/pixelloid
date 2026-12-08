@@ -1854,13 +1854,22 @@ function drawFallback(label) {
   ctx.fillText(label || "Loading plates…", W / 2, H / 2);
 }
 
-// particles of gold dust over plates
-const dust = Array.from({ length: 40 }, () => ({
+// Mood-matched atmospheric FX per episode (embers, divine rays, night sparks, saffron petals)
+const epNumInt = parseInt(EPISODE.id || "1", 10) || 1;
+const fxMood =
+  epNumInt === 9 ? "divine" :
+  epNumInt === 20 ? "night" :
+  epNumInt >= 10 && epNumInt <= 21 ? "embers" :
+  "petals";
+let fxEnabled = true;
+
+const dust = Array.from({ length: fxMood === "embers" ? 55 : 42 }, () => ({
   x: Math.random(),
   y: Math.random(),
-  s: 0.5 + Math.random() * 1.8,
-  v: 0.02 + Math.random() * 0.04,
+  s: fxMood === "petals" ? (1.6 + Math.random() * 2.4) : (0.7 + Math.random() * 2.1),
+  v: fxMood === "embers" ? (0.04 + Math.random() * 0.08) : (0.018 + Math.random() * 0.036),
   a: Math.random() * Math.PI * 2,
+  hue: Math.random(),
 }));
 
 let lastTs = performance.now();
@@ -1883,6 +1892,7 @@ function frame(now) {
       document.body.classList.remove("idle");
       endCard.classList.add("show");
       dialogueEl.classList.add("hidden");
+      onEpisodeFinished();
     }
     updateBeat(t);
   }
@@ -1921,16 +1931,46 @@ function frame(now) {
     loader?.classList.add("done");
   }
 
-  // gold dust overlay
-  ctx.save();
-  for (const d of dust) {
-    ctx.globalAlpha = 0.15 + fade * 0.1;
-    ctx.beginPath();
-    ctx.arc(d.x * W, d.y * H, d.s, 0, Math.PI * 2);
-    ctx.fillStyle = "#e8c547";
-    ctx.fill();
+  // Mood-matched atmospheric FX overlay
+  if (fxEnabled) {
+    ctx.save();
+    if (fxMood === "divine") {
+      // Soft golden sunbeam shafts for Bhagavad Gita
+      const gRay = ctx.createRadialGradient(W * 0.5, H * 0.15, 10, W * 0.5, H * 0.3, Math.max(W, H) * 0.65);
+      gRay.addColorStop(0, "rgba(245, 206, 98, 0.14)");
+      gRay.addColorStop(1, "rgba(245, 206, 98, 0)");
+      ctx.fillStyle = gRay;
+      ctx.fillRect(0, 0, W, H);
+    }
+    for (const d of dust) {
+      const px = d.x * W;
+      const py = d.y * H;
+      if (fxMood === "embers") {
+        ctx.globalAlpha = 0.25 + 0.35 * Math.sin(d.a + now * 0.004);
+        ctx.fillStyle = d.hue > 0.45 ? "#ff7a33" : "#f5c43d";
+        ctx.beginPath();
+        ctx.arc(px, py, d.s, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (fxMood === "night") {
+        ctx.globalAlpha = 0.2 + 0.25 * Math.abs(Math.sin(d.a + now * 0.003));
+        ctx.fillStyle = d.hue > 0.6 ? "#fb923c" : "#93c5fd";
+        ctx.fillRect(px, py, d.s * 0.9, d.s * 2.2);
+      } else if (fxMood === "petals") {
+        ctx.globalAlpha = 0.16 + fade * 0.1;
+        ctx.fillStyle = d.hue > 0.5 ? "#e8c547" : "#f29b50";
+        ctx.beginPath();
+        ctx.ellipse(px, py, d.s * 1.3, d.s * 0.65, d.a + now * 0.0007, 0, Math.PI * 2);
+        ctx.fill();
+      } else {
+        ctx.globalAlpha = 0.2 + fade * 0.12;
+        ctx.fillStyle = "#f5d77a";
+        ctx.beginPath();
+        ctx.arc(px, py, d.s, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+    ctx.restore();
   }
-  ctx.restore();
 
   // vignette
   const vig = 0.35 + (zoom - 1) * 0.4;
@@ -2088,10 +2128,165 @@ if (params.get("clean") === "1") document.body.classList.add("clean");
 if (params.get("auto") === "1") btnPlay.click();
 wake();
 
-// Space toggles play
+// Space toggles play; ←/→ jump beats; M toggles music; K toggles Katha Companion
 window.addEventListener("keydown", (e) => {
+  if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
   if (e.code === "Space" && !(e.target instanceof HTMLButtonElement)) {
     e.preventDefault();
     btnPlay.click();
+  } else if (e.code === "ArrowRight") {
+    const nxt = Math.min(EPISODE.beats.length - 1, Math.max(0, lastBeatIdx + 1));
+    seekToBeat(nxt);
+  } else if (e.code === "ArrowLeft") {
+    const prv = Math.max(0, lastBeatIdx - 1);
+    seekToBeat(prv);
+  } else if (e.key === "m" || e.key === "M") {
+    btnMute?.click();
+  } else if (e.key === "k" || e.key === "K") {
+    toggleKathaDrawer();
   }
 });
+
+// ── Enrichment: FX Toggle, Watched Progress, Auto-Advance & Katha Companion ──
+const btnFx = document.getElementById("btn-fx");
+btnFx?.addEventListener("click", () => {
+  fxEnabled = !fxEnabled;
+  btnFx.textContent = fxEnabled ? "FX ✓" : "FX";
+  btnFx.setAttribute("aria-pressed", fxEnabled ? "true" : "false");
+});
+
+function seekToBeat(idx) {
+  const b = EPISODE.beats[idx];
+  if (!b) return;
+  cancelNextCountdown();
+  t = b.t;
+  lastBeatIdx = -1;
+  ended = false;
+  endCard.classList.remove("show");
+  katha.stop();
+  updateBeat(t, { speak: playing });
+  highlightKathaBeat(idx);
+}
+
+try {
+  localStorage.setItem("mb_last_ep_v1", String(EPISODE.id).padStart(2, "0"));
+} catch { /* ignore */ }
+
+let nextTimer = null;
+const btnNextEp = document.getElementById("btn-next-ep");
+const nextCountdownEl = document.getElementById("next-countdown");
+
+function cancelNextCountdown() {
+  if (nextTimer) { clearInterval(nextTimer); nextTimer = null; }
+  if (nextCountdownEl) nextCountdownEl.textContent = "";
+}
+btnReplay?.addEventListener("click", cancelNextCountdown);
+
+function onEpisodeFinished() {
+  try {
+    const arr = JSON.parse(localStorage.getItem("mb_watched_v1") || "[]");
+    const id = String(EPISODE.id).padStart(2, "0");
+    if (!arr.includes(id)) {
+      arr.push(id);
+      localStorage.setItem("mb_watched_v1", JSON.stringify(arr));
+    }
+  } catch { /* ignore */ }
+  const curIdx = EPISODES.findIndex((e) => e.id === String(EPISODE.id).padStart(2, "0"));
+  const nextEp = curIdx >= 0 ? EPISODES.slice(curIdx + 1).find((e) => e.status === "live" && e.play) : null;
+  if (nextEp && btnNextEp) {
+    const nextUrl = `${nextEp.play}&auto=1`;
+    btnNextEp.href = nextUrl;
+    btnNextEp.textContent = `Next: Ep ${nextEp.id} — ${nextEp.title} →`;
+    btnNextEp.classList.remove("hidden");
+    let left = 5;
+    if (nextCountdownEl) nextCountdownEl.innerHTML = `Up next in <strong>${left}s</strong> · <button type="button" class="link-cancel" id="cancel-next">Cancel</button>`;
+    document.getElementById("cancel-next")?.addEventListener("click", cancelNextCountdown);
+    nextTimer = setInterval(() => {
+      left -= 1;
+      if (left <= 0) {
+        cancelNextCountdown();
+        location.href = nextUrl;
+      } else if (nextCountdownEl) {
+        const strong = nextCountdownEl.querySelector("strong");
+        if (strong) strong.textContent = `${left}s`;
+      }
+    }, 1000);
+  }
+}
+
+// Katha Companion Drawer (Raga, Cast, Sources & Clickable Beat Transcript)
+const kathaDrawer = document.getElementById("katha-drawer");
+const kathaBody = document.getElementById("katha-body");
+const btnKatha = document.getElementById("btn-katha");
+const btnKathaClose = document.getElementById("btn-katha-close");
+let kathaLoaded = false;
+
+function highlightKathaBeat(idx) {
+  kathaBody?.querySelectorAll(".katha-beat").forEach((el) => {
+    el.classList.toggle("active", Number(el.dataset.idx) === idx);
+  });
+}
+
+async function loadKathaContent() {
+  if (kathaLoaded || !kathaBody) return;
+  kathaLoaded = true;
+  const epDir = (EPISODE.stillsDir || "").replace(/stills\/?$/, "");
+  const titleEl = document.getElementById("katha-title");
+  if (titleEl) titleEl.textContent = `Ep ${EPISODE.id} · ${EPISODE.title}`;
+
+  let castData = null, pbData = null;
+  try { const r = await fetch(`${epDir}cast-sheet.json`); if (r.ok) castData = await r.json(); } catch {}
+  try { const r = await fetch(`${epDir}plate-bible.json`); if (r.ok) pbData = await r.json(); } catch {}
+
+  const ragaName = EPISODE.music?.raga || "default";
+  const ragaNote = EPISODE.music?.note || "Classical Hindustani tanpura and bansuri underscore.";
+  const castItems = Array.isArray(castData?.cast)
+    ? castData.cast
+    : (castData?.cast && typeof castData.cast === "object"
+        ? Object.keys(castData.cast).map((k) => ({ name: k.replace(/_/g, " & ").replace(/\b\w/g, (c) => c.toUpperCase()) }))
+        : (castData?.characters ? Object.keys(castData.characters).map((k) => ({ name: k })) : []));
+
+  const srcRaw = pbData?.source_block || pbData?.sources || "";
+  let srcHtml = "";
+  if (typeof srcRaw === "string" && srcRaw.trim()) {
+    srcHtml = `<p class="katha-src">${srcRaw}</p>`;
+  } else if (srcRaw && typeof srcRaw === "object") {
+    const rows = Object.entries(srcRaw)
+      .filter(([, v]) => typeof v === "string" && v.trim())
+      .slice(0, 6)
+      .map(([k, v]) => `<li><strong>${k.replace(/_/g, " ")}:</strong> ${v}</li>`)
+      .join("");
+    if (rows) srcHtml = `<ul class="katha-src-list">${rows}</ul>`;
+  }
+
+  const beatsHtml = EPISODE.beats
+    .map((b, i) => b.text ? `<button type="button" class="katha-beat${i === lastBeatIdx ? " active" : ""}" data-idx="${i}"><span class="kb-t">${fmt(b.t)}</span><span class="kb-txt">${b.text}</span></button>` : "")
+    .join("");
+
+  kathaBody.innerHTML = `
+    <div class="katha-sec">
+      <h3>Raga Underscore · ${ragaName}</h3>
+      <p>${ragaNote}</p>
+    </div>
+    ${castItems.length ? `<div class="katha-sec"><h3>Cast in this Episode</h3><div class="katha-pills">${castItems.slice(0, 10).map((c) => `<span class="katha-pill">${c.name || c.id}</span>`).join("")}</div></div>` : ""}
+    ${srcHtml ? `<div class="katha-sec"><h3>Classical Sources</h3>${srcHtml}</div>` : ""}
+    <div class="katha-sec">
+      <h3>Beat Transcript <small>(tap any line to jump)</small></h3>
+      <div class="katha-beats">${beatsHtml}</div>
+    </div>
+  `;
+  kathaBody.querySelectorAll(".katha-beat").forEach((btn) => {
+    btn.addEventListener("click", () => seekToBeat(Number(btn.dataset.idx)));
+  });
+}
+
+function toggleKathaDrawer(force) {
+  if (!kathaDrawer) return;
+  const open = typeof force === "boolean" ? force : !kathaDrawer.classList.contains("open");
+  kathaDrawer.classList.toggle("open", open);
+  kathaDrawer.setAttribute("aria-hidden", open ? "false" : "true");
+  btnKatha?.setAttribute("aria-expanded", open ? "true" : "false");
+  if (open) loadKathaContent();
+}
+btnKatha?.addEventListener("click", () => toggleKathaDrawer());
+btnKathaClose?.addEventListener("click", () => toggleKathaDrawer(false));

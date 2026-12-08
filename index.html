@@ -8,190 +8,560 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Pixelloid — interactive shows</title>
+  <title>Pixelloid — Chronicles in Shadow &amp; Gold</title>
   <meta name="author" content="Avinash Peyyety" />
   <link rel="canonical" href="https://avinashpeyyety.github.io/pixelloid/" />
-  <meta name="description" content="Pixelloid: kids-grok, Chocolate Dance School, Cosmos, Mahābhārata, Shivaji, and Mārkaṇḍeya Purāṇa" />
+  <meta name="description" content="Pixelloid: an illuminated period archive of three interactive Indian chronicles — Mahābhārata, Mārkaṇḍeya Purāṇa, and Shivaji." />
+  <meta property="og:title" content="Pixelloid — Chronicles in Shadow & Gold" />
+  <meta property="og:description" content="Three illuminated scrolls — Mahābhārata, Mārkaṇḍeya Purāṇa, and Shivaji." />
+  <meta property="og:image" content="https://avinashpeyyety.github.io/pixelloid/mahabharata/episodes/01-birds-eye/stills/poster.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@400;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #0c0e16;
-      --card: rgba(255, 255, 255, 0.05);
-      --border: rgba(255, 255, 255, 0.1);
-      --text: #eef1f7;
-      --muted: #8b93a7;
-      --a: #7dd3fc;
-      --b: #fbbf24;
-      --c: #a78bfa;
-      --d: #e8a838;
-      --e: #8DA3B8;
-      --f: #e05a5a;
+      --void: #080709;
+      --ink: #110e12;
+      --parchment: #efe3c8;
+      --parchment-dim: #b4a58a;
+      --muted: #7f7361;
+      --gold: #d6a24f;
+      --gold-soft: rgba(214, 162, 79, 0.28);
+      --gold-faint: rgba(214, 162, 79, 0.12);
+      --crimson: #c24b43;
+      --saffron: #d97736;
+      --slate: #8fa3b5;
+      --mx: 50%;
+      --my: 24%;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      min-height: 100%;
+      background: var(--void);
+      color: var(--parchment);
+    }
+
     body {
-      min-height: 100vh;
-      font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+      position: relative;
+      overflow-x: hidden;
+      font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
       background:
-        radial-gradient(ellipse 80% 50% at 20% 0%, rgba(125, 211, 252, 0.12), transparent 50%),
-        radial-gradient(ellipse 60% 40% at 90% 10%, rgba(251, 191, 36, 0.1), transparent 45%),
-        radial-gradient(ellipse 50% 35% at 50% 100%, rgba(167, 139, 250, 0.1), transparent 50%),
-        var(--bg);
-      color: var(--text);
-      padding: 2.5rem 1.25rem 3rem;
-      line-height: 1.45;
+        radial-gradient(circle 680px at var(--mx) var(--my), rgba(214, 162, 79, 0.085), transparent 65%),
+        radial-gradient(ellipse 85% 55% at 50% -10%, rgba(124, 62, 34, 0.22), transparent 65%),
+        radial-gradient(ellipse 70% 50% at 50% 110%, rgba(72, 24, 28, 0.22), transparent 65%),
+        linear-gradient(180deg, #0b090c 0%, #070608 55%, #0d0a0c 100%);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
-    .wrap { max-width: 880px; margin: 0 auto; }
-    .brand {
-      font-size: 0.72rem;
-      letter-spacing: 0.16em;
+
+    /* Atmospheric canvas & fine archival grain */
+    #motes {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.55;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      opacity: 0.06;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    }
+
+    /* Subtle museum vignette */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      box-shadow: inset 0 0 140px rgba(0, 0, 0, 0.85);
+    }
+
+    .archive {
+      position: relative;
+      z-index: 2;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 2.75rem;
+    }
+
+    /* Ceremonial Masthead */
+    .masthead {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3.25rem;
+    }
+
+    .sigil {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.9rem;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.34em;
       text-transform: uppercase;
-      color: var(--muted);
-      font-weight: 600;
-      margin-bottom: 0.5rem;
+      color: var(--gold);
+      margin-bottom: 1.15rem;
     }
+
+    .sigil::before,
+    .sigil::after {
+      content: "";
+      width: 42px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-soft), transparent);
+    }
+
     h1 {
-      font-size: clamp(1.75rem, 4vw, 2.25rem);
-      letter-spacing: -0.03em;
-      margin-bottom: 0.5rem;
+      font-family: "Cinzel", Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(2.4rem, 5.5vw, 3.85rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--parchment);
+      text-shadow: 0 4px 30px rgba(214, 162, 79, 0.16);
+      margin-bottom: 0.9rem;
     }
-    .lead { color: var(--muted); margin-bottom: 2rem; max-width: 40em; }
-    .grid {
-      display: grid;
-      gap: 1rem;
+
+    .epigraph {
+      font-size: clamp(1.12rem, 2vw, 1.32rem);
+      font-style: italic;
+      color: var(--parchment-dim);
+      font-weight: 400;
+      letter-spacing: 0.01em;
     }
-    @media (min-width: 640px) {
-      .grid { grid-template-columns: 1fr 1fr; }
+
+    .rule-ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin: 1.65rem auto 0;
+      color: var(--gold);
+      opacity: 0.7;
+      font-size: 0.85rem;
     }
-    @media (min-width: 900px) {
-      .grid { grid-template-columns: 1fr 1fr; }
-    }
-    @media (min-width: 1100px) {
-      .grid { grid-template-columns: 1fr 1fr 1fr 1fr; }
-    }
-    a.card {
+
+    .rule-ornament span {
       display: block;
+      width: 84px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-soft), transparent);
+    }
+
+    /* Three-Folio Triptych */
+    .triptych {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+
+    @media (max-width: 920px) {
+      .triptych {
+        grid-template-columns: 1fr;
+        max-width: 520px;
+        margin: 0 auto;
+      }
+    }
+
+    .folio {
+      position: relative;
+      display: flex;
+      flex-direction: column;
       text-decoration: none;
       color: inherit;
-      padding: 1.25rem 1.35rem;
-      border-radius: 18px;
-      border: 1px solid var(--border);
-      background: var(--card);
-      backdrop-filter: blur(12px);
-      transition: border-color 0.15s, transform 0.15s, background 0.15s;
-      min-height: 11rem;
+      background:
+        linear-gradient(180deg, rgba(24, 19, 22, 0.92) 0%, rgba(13, 10, 14, 0.97) 100%);
+      border: 1px solid var(--gold-faint);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.45s ease, box-shadow 0.45s ease;
+      box-shadow: 0 22px 55px rgba(0, 0, 0, 0.65);
     }
-    a.card:hover {
-      border-color: rgba(125, 211, 252, 0.4);
-      background: rgba(125, 211, 252, 0.08);
-      transform: translateY(-2px);
+
+    /* Inner hairline brass frame */
+    .folio::before {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border: 1px solid rgba(214, 162, 79, 0.14);
+      pointer-events: none;
+      z-index: 3;
+      transition: border-color 0.45s ease;
     }
-    a.card.dance:hover {
-      border-color: rgba(251, 191, 36, 0.45);
-      background: rgba(251, 191, 36, 0.08);
+
+    /* Subtle top glow bar per chronicle */
+    .folio::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 18%;
+      right: 18%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent, var(--gold)), transparent);
+      opacity: 0.55;
+      z-index: 4;
+      transition: opacity 0.4s ease, left 0.4s ease, right 0.4s ease;
     }
-    a.card.cosmos:hover {
-      border-color: rgba(167, 139, 250, 0.5);
-      background: rgba(167, 139, 250, 0.1);
+
+    .folio.maha { --accent: #e5a946; }
+    .folio.markandeya { --accent: #d4574e; }
+    .folio.shivaji { --accent: #d4884a; }
+
+    .folio:hover {
+      transform: translateY(-6px);
+      border-color: rgba(214, 162, 79, 0.42);
+      box-shadow:
+        0 30px 70px rgba(0, 0, 0, 0.8),
+        0 0 42px rgba(214, 162, 79, 0.09);
     }
-    a.card.maha:hover {
-      border-color: rgba(232, 168, 56, 0.5);
-      background: rgba(232, 168, 56, 0.1);
+
+    .folio:hover::before {
+      border-color: rgba(214, 162, 79, 0.32);
     }
-    a.card.shivaji:hover {
-      border-color: rgba(141, 163, 184, 0.5);
-      background: rgba(141, 163, 184, 0.1);
+
+    .folio:hover::after {
+      opacity: 1;
+      left: 6%;
+      right: 6%;
     }
-    a.card.markandeya:hover {
-      border-color: rgba(224, 90, 90, 0.5);
-      background: rgba(224, 90, 90, 0.1);
+
+    .plate-wrap {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #09070a;
     }
-    .card h2 {
-      font-size: 1.1rem;
-      margin-bottom: 0.35rem;
+
+    .plate-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      filter: sepia(18%) contrast(1.04) brightness(0.76);
+      transform: scale(1.02);
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), filter 0.6s ease;
     }
-    .card p { font-size: 0.9rem; color: var(--muted); }
-    .card .path {
-      display: inline-block;
-      margin-top: 0.85rem;
-      font-family: ui-monospace, Menlo, monospace;
-      font-size: 0.72rem;
-      color: var(--a);
+
+    .folio:hover .plate-wrap img {
+      transform: scale(1.075);
+      filter: sepia(6%) contrast(1.08) brightness(0.94);
     }
-    a.card.dance .path { color: var(--b); }
-    a.card.cosmos .path { color: var(--c); }
-    a.card.maha .path { color: var(--d); }
-    a.card.shivaji .path { color: var(--e); }
-    a.card.markandeya .path { color: var(--f); }
-    footer {
-      margin-top: 2.5rem;
-      font-size: 0.8rem;
+
+    .plate-shade {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(8, 7, 9, 0.25) 0%, rgba(8, 7, 9, 0.05) 45%, rgba(13, 10, 14, 0.96) 100%);
+      pointer-events: none;
+    }
+
+    .folio-num {
+      position: absolute;
+      top: 18px;
+      left: 20px;
+      z-index: 2;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.66rem;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      color: var(--parchment);
+      background: rgba(8, 7, 9, 0.72);
+      border: 1px solid rgba(214, 162, 79, 0.28);
+      padding: 0.25rem 0.6rem;
+      backdrop-filter: blur(4px);
+    }
+
+    .script-mark {
+      position: absolute;
+      bottom: 12px;
+      right: 20px;
+      z-index: 2;
+      font-family: "Noto Serif Devanagari", serif;
+      font-size: 1.05rem;
+      color: var(--accent, var(--gold));
+      opacity: 0.82;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.95);
+    }
+
+    .folio-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      padding: 1.35rem 1.65rem 1.65rem;
+    }
+
+    .folio-era {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent, var(--gold));
+      margin-bottom: 0.45rem;
+    }
+
+    .folio h2 {
+      font-family: "Cinzel", Georgia, serif;
+      font-weight: 600;
+      font-size: 1.38rem;
+      letter-spacing: 0.04em;
+      color: var(--parchment);
+      margin-bottom: 0.6rem;
+    }
+
+    .folio p {
+      font-size: 1.05rem;
+      color: var(--parchment-dim);
+      line-height: 1.55;
+      margin-bottom: 1.35rem;
+    }
+
+    .folio-enter {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 0.9rem;
+      border-top: 1px solid rgba(214, 162, 79, 0.14);
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--parchment);
+    }
+
+    .folio-enter .arrow {
+      color: var(--accent, var(--gold));
+      transition: transform 0.35s ease;
+    }
+
+    .folio:hover .folio-enter .arrow {
+      transform: translateX(5px);
+    }
+
+    /* Archival Colophon */
+    .colophon {
+      margin-top: 3.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(214, 162, 79, 0.15);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem 1.5rem;
+      font-size: 0.92rem;
       color: var(--muted);
     }
-    footer a { color: var(--a); }
+
+    .colophon a {
+      color: var(--parchment-dim);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(214, 162, 79, 0.25);
+      padding-bottom: 1px;
+      transition: color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .colophon a:hover {
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+
+    .colophon-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+    }
+
+    .license-note {
+      margin: 1.25rem auto 0.5rem;
+      text-align: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: var(--muted);
+      opacity: 0.78;
+      letter-spacing: 0.02em;
+    }
+
+    .license-note a {
+      color: inherit;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #motes { display: none; }
+      .folio, .plate-wrap img, .folio-enter .arrow { transition: none; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <p class="brand">Pixelloid</p>
-    <h1>Interactive shows</h1>
-    <p class="lead">
-      Browser experiences — kids comedy, dance school, solar-system theater, Mahābhārata, and Shivaji episodes.
-      No signup. Pick one and play.
-    </p>
-    <div class="grid">
-      <a class="card" href="kids-grok/">
-        <h2>Kids · Grok Ara</h2>
-        <p>Brother, sister &amp; Grok Ara — comic dialogue with voice &amp; music.</p>
-        <span class="path">/pixelloid/kids-grok/</span>
-      </a>
-      <a class="card dance" href="chocolate-dance/">
-        <h2>Chocolate Dance School</h2>
-        <p>Professor Cocoa teaches silly chocolates to dance — Three.js short.</p>
-        <span class="path">/pixelloid/chocolate-dance/</span>
-      </a>
-      <a class="card cosmos" href="cosmos/">
-        <h2>Cosmos</h2>
-        <p>Solar system, Earth launch sites, and LEO theater — modern 3D sim.</p>
-        <span class="path">/pixelloid/cosmos/</span>
-      </a>
-      <a class="card maha" href="mahabharata/">
-        <h2>Mahābhārata</h2>
-        <p>Phad-style itihāsa — 2D narrative cloth. Ep 01: The Bird's Eye.</p>
-        <span class="path">/pixelloid/mahabharata/</span>
-      </a>
-      <a class="card shivaji" href="shivaji/">
-        <h2>Shivaji</h2>
-        <p>Sketchbook-style tales of Shivaji Maharaj. Ep 01: Sinhagad.</p>
-        <span class="path">/pixelloid/shivaji/</span>
-      </a>
-      <a class="card markandeya" href="markandeya/">
-        <h2>Mārkaṇḍeya Purāṇa</h2>
-        <p>Devī Māhātmyam — the glory of the Goddess, one episode a week. Ep 01: The King and the Merchant.</p>
-        <span class="path">/pixelloid/markandeya/</span>
-      </a>
-    </div>
-    <footer>
-      Source:
-      <a href="https://github.com/avinashpeyyety/pixelloid">github.com/avinashpeyyety/pixelloid</a>
-    </footer>
-  </div>
+  <canvas id="motes" aria-hidden="true"></canvas>
 
-  <footer style="margin:18px auto 10px;padding:8px 12px;text-align:center;font:500 11.5px/1.4 system-ui,sans-serif;opacity:0.72;letter-spacing:0.02em;">
-    Created by <strong>Avinash Peyyety</strong> · Free &amp; Non-Commercial
-    (<a href="https://polyformproject.org/licenses/noncommercial/1.0.0" target="_blank" rel="noreferrer" style="color:inherit;">PolyForm Noncommercial 1.0.0</a>) ·
-    Official: <a href="https://avinashpeyyety.github.io/pixelloid/" style="color:inherit;">avinashpeyyety.github.io/pixelloid</a>
-  </footer>
+  <main class="archive">
+    <header class="masthead">
+      <div class="sigil">The Pixelloid Archive</div>
+      <h1>Pixelloid</h1>
+      <p class="epigraph">
+        Three ancient scrolls, lit by a single lamp — step into the hush between ink, voice, and memory.
+      </p>
+      <div class="rule-ornament" aria-hidden="true">
+        <span></span>&#10022;<span></span>
+      </div>
+    </header>
+
+    <section class="triptych" aria-label="Chronicles">
+      <a class="folio maha" href="mahabharata/">
+        <div class="plate-wrap">
+          <img src="mahabharata/episodes/01-birds-eye/stills/poster.jpg" alt="Mahābhārata illuminated Phad scroll" loading="eager" />
+          <div class="plate-shade"></div>
+          <span class="folio-num">Folio I</span>
+          <span class="script-mark" lang="sa">महाभारतम्</span>
+        </div>
+        <div class="folio-body">
+          <div class="folio-era">Phad Narrative Cloth · Itihāsa</div>
+          <h2>Mahābhārata</h2>
+          <p>
+            Painted cloth, raga drone, and whispered dharma — from the clay bird on a banyan branch to the darkening sky of Kurukṣetra.
+          </p>
+          <div class="folio-enter">
+            <span>Unroll the Scroll</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="folio markandeya" href="markandeya/">
+        <div class="plate-wrap">
+          <img src="markandeya/episodes/01-king-and-merchant/stills/poster.jpg" alt="Mārkaṇḍeya Purāṇa forest hermitage" loading="eager" />
+          <div class="plate-shade"></div>
+          <span class="folio-num">Folio II</span>
+          <span class="script-mark" lang="sa">मार्कण्डेय पुराणम्</span>
+        </div>
+        <div class="folio-body">
+          <div class="folio-era">Devī Māhātmyam · Sacred Night</div>
+          <h2>Mārkaṇḍeya Purāṇa</h2>
+          <p>
+            A deposed king and an exiled merchant meet at a forest ashram, where a sage lifts the veil of Mahāmāyā across the Three Charitras.
+          </p>
+          <div class="folio-enter">
+            <span>Enter the Sanctum</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="folio shivaji" href="shivaji/">
+        <div class="plate-wrap">
+          <img src="shivaji/episodes/01-sinhagad/stills/shot01.png" alt="Shivaji Sahyadri fortress graphite sketch" loading="eager" />
+          <div class="plate-shade"></div>
+          <span class="folio-num">Folio III</span>
+          <span class="script-mark" lang="mr">स्वराज्य</span>
+        </div>
+        <div class="folio-body">
+          <div class="folio-era">Sahyādri Sketchbook · 17th Century</div>
+          <h2>Shivaji</h2>
+          <p>
+            Graphite, sepia ink, and cliffside mist — nocturnal dispatches from the mountain forts where Swarajya was forged against empires.
+          </p>
+          <div class="folio-enter">
+            <span>Open the Sketchbook</span>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </div>
+        </div>
+      </a>
+    </section>
+
+    <div class="colophon">
+      <span>No signup · Best experienced with sound</span>
+      <div class="colophon-links">
+        <a href="https://github.com/avinashpeyyety/pixelloid">Archive Source</a>
+        <a href="https://avinashpeyyety.github.io/pixelloid-kids/">Pixelloid Kids Studio</a>
+      </div>
+    </div>
+
+    <footer class="license-note">
+      Created by <strong>Avinash Peyyety</strong> · Free &amp; Non-Commercial
+      (<a href="https://polyformproject.org/licenses/noncommercial/1.0.0" target="_blank" rel="noreferrer">PolyForm Noncommercial 1.0.0</a>) ·
+      Official: <a href="https://avinashpeyyety.github.io/pixelloid/">avinashpeyyety.github.io/pixelloid</a>
+    </footer>
+  </main>
+
   <script>
     (function () {
+      /* Subtle lamp-glow cursor halo */
+      var root = document.documentElement;
+      window.addEventListener("pointermove", function (e) {
+        var x = ((e.clientX / window.innerWidth) * 100).toFixed(1) + "%";
+        var y = ((e.clientY / window.innerHeight) * 100).toFixed(1) + "%";
+        root.style.setProperty("--mx", x);
+        root.style.setProperty("--my", y);
+      }, { passive: true });
+
+      /* Drifting candlelit dust motes */
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        var c = document.getElementById("motes");
+        var ctx = c && c.getContext("2d");
+        if (ctx) {
+          var w = 0, h = 0, motes = [];
+          function resize() {
+            w = c.width = window.innerWidth;
+            h = c.height = window.innerHeight;
+          }
+          resize();
+          window.addEventListener("resize", resize);
+          for (var i = 0; i < 38; i++) {
+            motes.push({
+              x: Math.random() * w,
+              y: Math.random() * h,
+              r: 0.6 + Math.random() * 1.45,
+              vx: (Math.random() - 0.5) * 0.14,
+              vy: -0.08 - Math.random() * 0.22,
+              a: 0.12 + Math.random() * 0.32,
+              p: Math.random() * Math.PI * 2
+            });
+          }
+          (function draw() {
+            ctx.clearRect(0, 0, w, h);
+            for (var j = 0; j < motes.length; j++) {
+              var m = motes[j];
+              m.p += 0.012;
+              m.x += m.vx + Math.sin(m.p) * 0.08;
+              m.y += m.vy;
+              if (m.y < -10) { m.y = h + 10; m.x = Math.random() * w; }
+              if (m.x < -10) m.x = w + 10;
+              if (m.x > w + 10) m.x = -10;
+              var alpha = m.a * (0.65 + 0.35 * Math.sin(m.p * 1.3));
+              ctx.fillStyle = "rgba(229, 178, 96, " + alpha.toFixed(3) + ")";
+              ctx.beginPath();
+              ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            requestAnimationFrame(draw);
+          })();
+        }
+      }
+
+      /* Official mirror check */
       var OFFICIAL = "https://avinashpeyyety.github.io/pixelloid/";
-      var h = (location.hostname || "").toLowerCase();
-      var ok = !h || h === "avinashpeyyety.github.io" || h === "localhost" || h === "127.0.0.1";
+      var host = (location.hostname || "").toLowerCase();
+      var ok = !host || host === "avinashpeyyety.github.io" || host === "localhost" || host === "127.0.0.1";
       var framed = false;
       try { framed = window.top !== window.self; } catch (e) { framed = true; }
       if (framed) { try { window.top.location.href = OFFICIAL; } catch (e) {} }
       if (!ok || framed) {
         var b = document.createElement("div");
-        b.style.cssText = "position:fixed;top:0;left:0;right:0;z-index:99999;background:#0c0e16;color:#eef1f7;font:600 12px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px;border-bottom:1px solid #d49b4b;";
-        b.innerHTML = "Unofficial mirror or embed — the free official version of Pixelloid by Avinash Peyyety is at <a href=\"" + OFFICIAL + "\" target=\"_top\" style=\"color:#ffd27d;text-decoration:underline;\">" + OFFICIAL + "</a>";
+        b.style.cssText = "position:fixed;top:0;left:0;right:0;z-index:99999;background:#080709;color:#efe3c8;font:600 12px/1.4 system-ui,sans-serif;text-align:center;padding:8px 12px;border-bottom:1px solid #d6a24f;";
+        b.innerHTML = "Unofficial mirror or embed — the free official version of Pixelloid by Avinash Peyyety is at <a href=\"" + OFFICIAL + "\" target=\"_top\" style=\"color:#d6a24f;text-decoration:underline;\">" + OFFICIAL + "</a>";
         document.body.prepend(b);
       }
     })();

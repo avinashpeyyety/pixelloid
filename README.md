@@ -1,56 +1,42 @@
-# Pixelloid — interactive browser shows
+# Pixelloid — Chronicles in Shadow & Gold
 
-Public monorepo of short, fun, and educational browser experiences.
+Public archive of three illuminated, period interactive browser chronicles.
 
 **GitHub:** https://github.com/avinashpeyyety/pixelloid  
-**Hub:** https://avinashpeyyety.github.io/pixelloid/
+**Live Archive:** https://avinashpeyyety.github.io/pixelloid/
 
-## Subprojects
+> Kids interactive projects (`kids-grok`, `chocolate-dance`) and the DevBot/AnnaBot feature-build intake (including Chacha Chaudhary comic segments) have moved to [`avinashpeyyety/pixelloid-kids`](https://github.com/avinashpeyyety/pixelloid-kids).  
+> Cosmos lives in [`avinashpeyyety/einstein-math`](https://avinashpeyyety.github.io/einstein-math/cosmos/).
 
-| Subproject | Path | Live |
-|------------|------|------|
-| **Kids · Grok Ara** | [`kids-grok/`](kids-grok/) | […/pixelloid/kids-grok/](https://avinashpeyyety.github.io/pixelloid/kids-grok/) |
-| **Chocolate Dance School** | [`chocolate-dance/`](chocolate-dance/) | […/pixelloid/chocolate-dance/](https://avinashpeyyety.github.io/pixelloid/chocolate-dance/) |
-| **Cosmos** | [`cosmos/`](cosmos/) | […/pixelloid/cosmos/](https://avinashpeyyety.github.io/pixelloid/cosmos/) |
-| **Mahābhārata** | [`mahabharata/`](mahabharata/) | […/pixelloid/mahabharata/](https://avinashpeyyety.github.io/pixelloid/mahabharata/) |
+## Chronicles
 
-Root [`index.html`](index.html) is the hub.
+| Folio | Chronicle | Path | Live |
+|-------|-----------|------|------|
+| **I** | **Mahābhārata** | [`mahabharata/`](mahabharata/) | […/pixelloid/mahabharata/](https://avinashpeyyety.github.io/pixelloid/mahabharata/) |
+| **II** | **Mārkaṇḍeya Purāṇa** | [`markandeya/`](markandeya/) | […/pixelloid/markandeya/](https://avinashpeyyety.github.io/pixelloid/markandeya/) |
+| **III** | **Shivaji** | [`shivaji/`](shivaji/) | […/pixelloid/shivaji/](https://avinashpeyyety.github.io/pixelloid/shivaji/) |
+
+Root [`index.html`](index.html) is the archive landing page.
 
 ## Local
 
 ```bash
 cd pixelloid
 python3 -m http.server 8767
-# http://127.0.0.1:8767/           hub
-# http://127.0.0.1:8767/kids-grok/
-# http://127.0.0.1:8767/chocolate-dance/
-# http://127.0.0.1:8767/cosmos/
+# http://127.0.0.1:8767/
 # http://127.0.0.1:8767/mahabharata/
-# http://127.0.0.1:8767/mahabharata/play.html?ep=01
+# http://127.0.0.1:8767/markandeya/
+# http://127.0.0.1:8767/shivaji/
 ```
 
 ## Deploy
 
-Push `main` → GitHub Pages (workflow). After any iterate that touches a subproject:
-
-```bash
-ai-lab-vault/scripts/publish-pages.sh pixelloid
-# cosmos-only (syncs lab cosmos/ first):
-ai-lab-vault/scripts/publish-pages.sh cosmos
-```
+Push `main` → GitHub Pages via [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml).
 
 ## Desktop tooling (MacBook Air)
 
 Production apps for asset pipelines — see [`TOOLING.md`](TOOLING.md).
 
-| App | Use |
-|-----|-----|
-| **Blender** | 3D / previs / export for Cosmos & Mahābhārata |
-| **REAPER** | Mix TTS + music beds before shipping audio |
-| **SketchUp 2026** | Stage / set / architecture blocking |
-| **FreeCAD** | **Default** mechanical CAD / STEP |
-| **GeoLibre** | GIS / maps / spatial tools |
-| **Onshape CAD** | Secondary cloud CAD (free-plan cases only) |
+## License
 
-Scratch projects: `_studio/{reaper,blender,sketchup}/` (gitignored except `.gitkeep`).
-
+PolyForm Noncommercial 1.0.0 — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).

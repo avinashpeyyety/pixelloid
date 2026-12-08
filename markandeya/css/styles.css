@@ -940,5 +940,96 @@ body.player.clean .sound-hint { display: none !important; }
 body.player.clean { cursor: none; }
 body.player.clean .dialogue { bottom: calc(40px + var(--safe-b)); }
 
+/* ==========================================================================
+ * Mārkaṇḍeya Purāṇa Enrichment (Three Charitras, Cast Gallery,
+ * Katha Companion Drawer, Sacred Stuti Verse Cards & Auto-Advance)
+ * ========================================================================== */
+.watch-progress { margin-top: 0.9rem; font-size: 0.84rem; color: var(--muted); letter-spacing: 0.02em; }
+.section-head-row {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 0.75rem 1rem; margin-bottom: 1.15rem;
+}
+.section-head-row .section-label { margin: 0; }
+.arc-filters { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.arc-pill {
+  appearance: none; border: 1px solid rgba(232, 197, 71, 0.25); background: rgba(255, 255, 255, 0.03);
+  color: var(--muted); font-family: var(--sans); font-size: 0.78rem; font-weight: 600;
+  padding: 0.35rem 0.75rem; border-radius: 999px; cursor: pointer;
+  transition: background 0.16s, color 0.16s, border-color 0.16s;
+}
+.arc-pill:hover { color: var(--text); border-color: rgba(232, 197, 71, 0.55); }
+.arc-pill.active { background: rgba(232, 197, 71, 0.18); color: var(--gold); border-color: var(--gold); }
+.arc-group { margin-bottom: 2.25rem; }
+.arc-header {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 0.4rem 1rem; padding-bottom: 0.5rem; margin-bottom: 1rem; border-bottom: 1px solid rgba(232, 197, 71, 0.16);
+}
+.arc-header h3 { font-family: var(--font); font-size: 1.35rem; font-weight: 600; color: var(--gold); margin: 0; }
+.arc-header span { font-family: var(--sans); font-size: 0.78rem; color: var(--faint); }
+.ep-thumb-watched {
+  position: absolute; top: 10px; left: 68px; font-family: var(--sans); font-size: 0.68rem; font-weight: 600;
+  padding: 2px 7px; border-radius: 999px; background: rgba(61, 122, 85, 0.85); color: #e6f7ec;
+  border: 1px solid rgba(125, 186, 148, 0.6);
+}
+
+.cast-section { margin-top: 2.5rem; }
+.cast-sub { font-size: 0.86rem; color: var(--muted); margin: -0.35rem 0 1.15rem; }
+.cast-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr)); gap: 0.9rem; }
+.cast-card {
+  background: rgba(255, 255, 255, 0.025); border: 1px solid rgba(232, 197, 71, 0.16);
+  border-radius: var(--radius-sm); overflow: hidden; transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.cast-card:hover { transform: translateY(-2px); border-color: rgba(232, 197, 71, 0.48); }
+.cast-img-wrap { aspect-ratio: 3 / 2; overflow: hidden; background: #0e0a16; }
+.cast-img-wrap img { width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block; }
+.cast-meta { padding: 0.65rem 0.75rem; display: flex; flex-direction: column; gap: 0.15rem; }
+.cast-meta strong { font-family: var(--font); font-size: 1.08rem; color: var(--gold); font-weight: 600; }
+.cast-meta span { font-size: 0.74rem; color: var(--muted); }
+
+.katha-drawer {
+  position: fixed; top: 0; right: 0; bottom: 0; width: min(420px, 92vw); z-index: 40;
+  background: rgba(11, 8, 18, 0.94); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  border-left: 1px solid rgba(232, 197, 71, 0.25); box-shadow: -12px 0 40px rgba(0, 0, 0, 0.65);
+  display: flex; flex-direction: column; transform: translateX(105%); transition: transform 0.24s ease;
+}
+.katha-drawer.open { transform: translateX(0); }
+.katha-head {
+  padding: 1rem 1.15rem; border-bottom: 1px solid rgba(232, 197, 71, 0.18);
+  display: flex; align-items: center; justify-content: space-between; gap: 0.75rem;
+}
+.katha-eyebrow { display: block; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); font-weight: 600; }
+.katha-head h2 { font-family: var(--font); font-size: 1.35rem; margin: 0.1rem 0 0; color: var(--text); }
+.katha-body { flex: 1; overflow-y: auto; padding: 1rem 1.15rem 2rem; display: flex; flex-direction: column; gap: 1.15rem; }
+.katha-sec h3 { font-family: var(--font); font-size: 1.05rem; color: var(--gold); margin: 0 0 0.45rem; }
+.katha-sec h3 small { font-family: var(--sans); font-size: 0.72rem; color: var(--faint); font-weight: 400; }
+.katha-sec p { font-size: 0.82rem; color: var(--muted); line-height: 1.55; margin: 0; }
+.katha-verse {
+  background: rgba(232, 197, 71, 0.07); border: 1px solid rgba(232, 197, 71, 0.28);
+  border-radius: 10px; padding: 0.85rem 0.95rem; display: flex; flex-direction: column; gap: 0.35rem;
+}
+.verse-deva { font-family: var(--font); font-size: 1.05rem !important; color: var(--gold) !important; line-height: 1.55 !important; }
+.verse-iast { font-style: italic; font-size: 0.78rem !important; color: var(--text) !important; opacity: 0.88; }
+.verse-mean { font-size: 0.8rem !important; color: var(--muted) !important; }
+.katha-src-list { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.8rem; color: var(--muted); line-height: 1.48; }
+.katha-src-list strong { color: var(--text); text-transform: capitalize; }
+.katha-pills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.katha-pill {
+  font-size: 0.74rem; padding: 0.2rem 0.6rem; border-radius: 999px;
+  border: 1px solid rgba(232, 197, 71, 0.3); background: rgba(232, 197, 71, 0.08); color: var(--text);
+}
+.katha-beats { display: flex; flex-direction: column; gap: 0.45rem; }
+.katha-beat {
+  text-align: left; display: flex; gap: 0.65rem; align-items: flex-start; padding: 0.55rem 0.65rem;
+  border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.07); background: rgba(255, 255, 255, 0.025);
+  color: var(--muted); cursor: pointer; font-family: var(--sans); font-size: 0.8rem; line-height: 1.42;
+  transition: border-color 0.14s, background 0.14s, color 0.14s;
+}
+.katha-beat:hover { border-color: rgba(232, 197, 71, 0.45); color: var(--text); }
+.katha-beat.active { border-color: var(--gold); background: rgba(232, 197, 71, 0.14); color: var(--text); }
+.kb-t { font-family: var(--mono); font-size: 0.72rem; color: var(--gold); flex-shrink: 0; margin-top: 2px; }
+.next-countdown { margin-top: 0.85rem; font-size: 0.82rem; color: var(--muted); }
+.link-cancel { appearance: none; background: none; border: 0; color: var(--gold); text-decoration: underline; cursor: pointer; font: inherit; padding: 0; }
+.hidden { display: none !important; }
+
 /* markandeya: honor [hidden] on hero poster/buttons until an episode is live */
 [hidden] { display: none !important; }

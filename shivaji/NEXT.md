@@ -13,7 +13,16 @@
 ## Orion remaster queue (do NOT remaster without Avinash's approval)
 - [ ] **Ep01 Sinhagad** — published 2026-10-28 (f29a099) with **Kokoro-82M bm_george** (local, `tts_ep01.py`), not Orion. Remaster = `python3 tools/render_orion_voice.py episodes/01-sinhagad --force` (17 lines, ~2.4k chars) → rebuild with `build_ep01.py` (expects `audio/lineNN.wav`; convert or point it at mp3) → replace `media/ep01-sinhagad.mp4`. Queued 2026-11-04; awaiting approval.
 
-## Now — Ep02 "Escape from Agra" (1666) · tick 2026-11-04
+## Now — Ep03 "Sindhudurg: The Fort in the Sea" (1664–1667) · shipped 2026-11-19
+- [x] Topic chosen from Ep03 candidates (Sindhudurg sea fort 1664: zero combat/gore, coastal engineering, fits muted blue/earth/torch/saffron palette cleanly)
+- [x] Script → `episodes/03-sindhudurg/script.md` (17 lines, 428 words, sources/legend notes)
+- [x] Shot list → `episodes/03-sindhudurg/shot-list.md`; cast → `cast-sheet.json`
+- [x] Character locks generated & saved: reused Ep01 `chars/shivaji.png` + locked `episodes/03-sindhudurg/chars/hiroji-indulkar.png` & `chars/konkan-mason.png`
+- [x] **Orion: OK** — full narration rendered 2026-11-18 → `episodes/03-sindhudurg/audio/line01–17.mp3` (159.24 s total, ~2,553 chars, 24 kHz/mono/128k, no ID3; `config/pronounce.json` updated).
+- [x] **Keyframes 17/17 complete** (`stills/shot01.png`–`shot17.png`) + `contact_sheet.jpg` approved 2026-11-19.
+- [x] **Built & Published 2026-11-19** — `build_ep03.py` → `episodes/03-sindhudurg/media/ep03-sindhudurg.mp4` (200.34 s, 4808 frames, ~3:20) + `poster.jpg`; card added to `shivaji/index.html`.
+
+## Previous — Ep02 "Escape from Agra" (1666) · tick 2026-11-04
 - [x] Topic chosen from Ep02 candidates (Agra chosen over Pratapgad: no combat, most kid-friendly; Coronation 1674 kept for later)
 - [x] Script draft → `episodes/02-escape-from-agra/script.md` (17 lines, 451 words, sources/legend notes) — **awaiting Avinash's script review**
 - [x] Shot list → `episodes/02-escape-from-agra/shot-list.md`; cast → `cast-sheet.json`
@@ -29,4 +38,4 @@
 - Open from Ep01: Avinash's v1 review / pronunciation check never recorded; optional Grok Imagine motion swap for Sh-09/11/12.
 
 ## Later
-- [ ] Ep 03 candidates: Pratapgad (1659 — would need careful bloodless treatment of Afzal Khan), Coronation (1674), Sindhudurg sea fort (1664)
+- [ ] Ep 04 candidates: Coronation at Raigad (1674), Pratapgad (1659 — would need careful bloodless treatment of Afzal Khan), Torna — Shivaji's First Fort (1646, age 16)

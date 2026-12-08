@@ -25,7 +25,7 @@ export const EPISODE = {
     raga: "bhairav",
     note: "Raga Bhairav — sacred dawn raga of stillness, reverence, and departure as the winter sun turns north (Uttarayana).",
   },
-  totalSec: 112,
+  totalSec: 95,
   stills: {
     poster: "episodes/25-northern-sun/stills/poster.jpg",
   },
@@ -66,7 +66,7 @@ export const EPISODE = {
       text: "Fifty-eight nights pass on Kurukshetra. Winter softens, and at last the sun turns north toward Uttarayana — the sacred half of the year.",
     },
     {
-      t: 12,
+      t: 10.5,
       plate: "return",
       zoom: 1.08,
       panX: 0.02,
@@ -76,7 +76,7 @@ export const EPISODE = {
       text: "Yudhishthira returns with his brothers, Krishna, and the sages, bringing garlands and sandalwood to the grandsire's arrow bed.",
     },
     {
-      t: 24,
+      t: 19.5,
       plate: "question",
       zoom: 1.1,
       panX: -0.02,
@@ -86,7 +86,7 @@ export const EPISODE = {
       text: "'Grandsire,' the king asks softly, 'who is the highest refuge in all the worlds, and what prayer brings peace to every heart?'",
     },
     {
-      t: 36,
+      t: 29,
       plate: "names",
       zoom: 1.12,
       panX: 0.02,
@@ -96,7 +96,7 @@ export const EPISODE = {
       text: "Bhishma's eyes shine toward Krishna. 'He stands before you,' he whispers — and begins to sing the thousand names of Vishnu, the Sahasranama.",
     },
     {
-      t: 48,
+      t: 39.5,
       plate: "blessing",
       zoom: 1.08,
       panX: 0,
@@ -106,7 +106,7 @@ export const EPISODE = {
       text: "The battlefield falls quiet as a temple. When the hymn ends, Bhishma asks Krishna's leave to lay down his body at last.",
     },
     {
-      t: 60,
+      t: 49.5,
       plate: "farewell",
       zoom: 1.1,
       panX: -0.02,
@@ -116,7 +116,7 @@ export const EPISODE = {
       text: "Krishna smiles with deep tenderness. 'You have kept every vow, grandsire. Return to the light you came from, free of sorrow.'",
     },
     {
-      t: 72,
+      t: 59.5,
       plate: "counsel",
       zoom: 1.08,
       panX: 0.02,
@@ -126,7 +126,7 @@ export const EPISODE = {
       text: "Bhishma looks one last time upon the Pandavas. 'Hold fast to truth,' he tells them, 'and guard the weak as I have guarded you.'",
     },
     {
-      t: 84,
+      t: 69.5,
       plate: "ascent",
       zoom: 1.14,
       panX: 0,
@@ -136,7 +136,7 @@ export const EPISODE = {
       text: "He closes his eyes and gathers his breath within. From the crown of his head, a golden flame rises like a star into the northern sky.",
     },
     {
-      t: 96,
+      t: 79.5,
       plate: "ganga",
       zoom: 1.06,
       panX: 0,
@@ -146,7 +146,7 @@ export const EPISODE = {
       text: "The sky rains blossoms upon Kurukshetra, and the river Ganga weeps gently for her son. A great age has ended — and the king's reign begins.",
     },
     {
-      t: 110,
+      t: 90.5,
       plate: "ganga",
       zoom: 1.02,
       panX: 0,

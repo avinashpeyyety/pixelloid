@@ -25,7 +25,7 @@ export const EPISODE = {
     raga: "malkauns",
     note: "Raga Malkauns (Bhairavi thaat) — deep midnight pentatonic raga of cosmic stillness, mystery, and awakening on the primordial ocean.",
   },
-  totalSec: 112,
+  totalSec: 111,
   stills: {
     poster: "episodes/02-madhu-kaitabha/stills/poster.jpg",
   },
@@ -66,7 +66,7 @@ export const EPISODE = {
       text: "At the end of an age, the whole universe becomes one vast, quiet ocean. Upon the coils of the great serpent Ananta, Lord Vishnu rests in deep Yoga-sleep.",
     },
     {
-      t: 12,
+      t: 12.5,
       plate: "lotus",
       zoom: 1.08,
       panX: 0.02,
@@ -86,7 +86,7 @@ export const EPISODE = {
       text: "Out of the cosmic waters emerge two towering asuras, Madhu and Kaitabha, proud and fierce, striding across the waves toward Brahma's lotus.",
     },
     {
-      t: 36,
+      t: 35.5,
       plate: "prayer",
       zoom: 1.08,
       panX: 0,
@@ -96,7 +96,7 @@ export const EPISODE = {
       text: "Seeing Vishnu still asleep, Brahma folds his hands and sings a sacred hymn to Yoga-nidra — the Great Goddess who dwells in Vishnu's eyes.",
     },
     {
-      t: 48,
+      t: 46,
       plate: "hymn",
       zoom: 1.12,
       panX: 0.02,
@@ -106,7 +106,7 @@ export const EPISODE = {
       text: "'O Mother of the worlds,' Brahma prays, 'you are peace and power, darkness and dawn. Release Lord Vishnu from his slumber, so the worlds may be saved!'",
     },
     {
-      t: 60,
+      t: 58.5,
       plate: "light",
       zoom: 1.14,
       panX: 0,
@@ -116,7 +116,7 @@ export const EPISODE = {
       text: "Answering his prayer, the radiant light of Mahamaya rises from Vishnu's brow and shines across the dark waters — and the Lord of the universe opens his eyes.",
     },
     {
-      t: 72,
+      t: 71,
       plate: "contest",
       zoom: 1.1,
       panX: -0.02,
@@ -126,7 +126,7 @@ export const EPISODE = {
       text: "Vishnu rises from Ananta's coils and meets the two giants across the endless sea. For five thousand years their contest shakes the waves.",
     },
     {
-      t: 84,
+      t: 81.5,
       plate: "boon",
       zoom: 1.12,
       panX: 0.02,
@@ -136,7 +136,7 @@ export const EPISODE = {
       text: "Guided by Mahamaya's wisdom, the proud giants offer Vishnu a boon. 'Then let your pride end here,' Vishnu replies — lifting them above the waters into pure light.",
     },
     {
-      t: 96,
+      t: 95,
       plate: "dawn",
       zoom: 1.06,
       panX: 0,
@@ -146,7 +146,7 @@ export const EPISODE = {
       text: "Peace returns to the cosmic ocean, and creation begins anew. 'Even the Lord of the universe,' sage Medhas tells the king, 'acts by the grace of the Devi.'",
     },
     {
-      t: 110,
+      t: 107,
       plate: "dawn",
       zoom: 1.02,
       panX: 0,

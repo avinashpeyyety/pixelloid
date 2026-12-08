@@ -11,7 +11,7 @@
 - [ ] **Active sprint board:** [`docs/SPRINT_PLAN.md`](docs/SPRINT_PLAN.md) — Track B (Ep 15+ factory).
 <!-- ship:now:start -->
 - Last ship: **Ep 24 *Rajadharma*** 2026-11-02 (`episodes/24-rajadharma/logic-reviews/RR-ship.md`). Week of 2026-11-02: 1 shipped.
-- [ ] **Track B next:** Ep 25 (Shanti/Anushasana Parva — Bhishma's teaching continues; pick up Ep 24's end line "The grandsire will go on teaching for many days, until the sun turns north.") — next sprint Monday 2026-11-09 11:47 AM CT.
+- [ ] **Track B next:** Ep 25 *The Northern Sun* (`episodes/25-northern-sun/script.js` drafted; 4/9 plates saved: `winter`, `blessing`, `counsel`, `ganga`). **BLOCKED: awaiting Orion** (`HTTP 403`: xAI team `0a0eef05-3a30-4e7c-808d-070cf2f0bbd0` out of credits / monthly spending limit reached) + remaining 5 plates (`return`, `question`, `names`, `farewell`, `ascent`) awaiting image quota reset or SuperGrok Imagine.
 <!-- ship:now:end -->
 
 ## Curiosity / explore

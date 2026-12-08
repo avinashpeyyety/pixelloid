@@ -11,7 +11,7 @@
 
 ## Now
 - [x] **Ep 01 *The King and the Merchant*** — shipped & **LIVE** (`2026-11-03`, `js/episodes.js` `status: "live"`, `suratha.jpg` fixed, GATE C + install PASS, Orion narration `orion-00…08`, raga *Puriya Dhanashri*).
-- [ ] **Ep 02 *Madhu and Kaitabha*** — next weekly sprint (needs `vishnu_yoganidra`, `brahma`, `madhu_kaitabha` locks; Devi still formless as Yoga-nidra light; raga *Malkauns*).
+- [ ] **Ep 02 *Madhu and Kaitabha*** (`episodes/02-madhu-kaitabha/script.js` drafted, raga *Malkauns*, formless Yoga-nidra light, zero gore). **BLOCKED: awaiting Orion** (`HTTP 403`: xAI team `0a0eef05-3a30-4e7c-808d-070cf2f0bbd0` out of credits / monthly spending limit reached) + 9 plates awaiting SuperGrok Imagine or image quota reset.
 - [ ] Pipeline tools added (`run_episode.py`, `retime_beats.py`, `optimize_stills.py`, `export_video.py`, `tools/tests/`).
 
 ## Done

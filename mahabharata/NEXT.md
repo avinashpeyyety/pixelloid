@@ -11,7 +11,7 @@
 - [ ] **Active sprint board:** [`docs/SPRINT_PLAN.md`](docs/SPRINT_PLAN.md) — Track B (Ep 15+ factory).
 <!-- ship:now:start -->
 - Last ship: **Ep 24 *Rajadharma*** 2026-11-02 (`episodes/24-rajadharma/logic-reviews/RR-ship.md`). Week of 2026-11-02: 1 shipped.
-- [ ] **Track B next:** Ep 25 *The Northern Sun* (`episodes/25-northern-sun/script.js` drafted & retimed to 95s; **Orion TTS 9/9 clips DONE**; 7/9 plates saved: `winter`, `return`, `blessing`, `farewell` [needs regen], `counsel`, `ascent`, `ganga`). Only remaining plates (`question`, `names`, plus `farewell` regen) needed before GATE C + live ship.
+- [ ] **Track B next:** Ep 25 *The Northern Sun* (`episodes/25-northern-sun/script.js` drafted & retimed to 95s; **Orion TTS 9/9 clips DONE**; 8/9 plates saved: `winter`, `return`, `question`, `blessing`, `farewell` [needs regen], `counsel`, `ascent`, `ganga`). Only `names` (plus `farewell` regen) needed before GATE C + live ship.
 <!-- ship:now:end -->
 
 ## Curiosity / explore

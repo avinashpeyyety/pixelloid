@@ -26,10 +26,11 @@ export const EPISODES = [
     title: "Madhu and Kaitabha",
     sanskrit: "मधुकैटभवधः",
     chapter: "Devī Māhātmyam · Chapter 1 (first charitra)",
-    duration: "",
-    status: "planned",
+    duration: "~111s",
+    status: "live",
     blurb:
       "Vishnu sleeps on the cosmic ocean. Two giants threaten Brahma on his lotus — and Brahma's hymn wakes the Goddess of Yoga-sleep.",
+    play: "play.html?ep=02",
   },
   {
     id: "03",

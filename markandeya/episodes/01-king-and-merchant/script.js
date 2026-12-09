@@ -53,8 +53,8 @@ export const EPISODE = {
   end: {
     title: "End of Episode 01",
     line: "‘Who is this Goddess?’ the king asked. And the sage began the oldest story of all…",
-    next: "index.html",
-    nextLabel: "All episodes",
+    next: "play.html?ep=02",
+    nextLabel: "Next: Ep 02 · Madhu and Kaitabha",
   },
   palette: {
     cloth: "#d8c49a",

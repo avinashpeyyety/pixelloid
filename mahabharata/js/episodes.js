@@ -291,4 +291,16 @@ export const EPISODES = [
       "Freed of pain by Krishna's grace, Bhishma teaches the new king from his bed of arrows — effort over fate, care like a mother's, the big fish and the little fish, taxes taken like a bee takes honey.",
     play: "play.html?ep=24",
   },
+  {
+    id: "25",
+    slug: "northern-sun",
+    title: "The Northern Sun",
+    sanskrit: "उत्तरायणम्",
+    chapter: "Anushasana Parva · Bhishma's departure at Uttarayana",
+    duration: "~95s",
+    status: "live",
+    blurb:
+      "As the winter sun turns north, Bhishma sings the thousand names of Vishnu before Krishna and the Pandavas — and departs in golden light as the Ganga weeps for her son.",
+    play: "play.html?ep=25",
+  },
 ];

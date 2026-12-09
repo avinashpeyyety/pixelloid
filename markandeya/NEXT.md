@@ -11,7 +11,8 @@
 
 ## Now
 - [x] **Ep 01 *The King and the Merchant*** — shipped & **LIVE** (`2026-11-03`, `js/episodes.js` `status: "live"`, `suratha.jpg` fixed, GATE C + install PASS, Orion narration `orion-00…08`, raga *Puriya Dhanashri*).
-- [ ] **Ep 02 *Madhu and Kaitabha*** (`episodes/02-madhu-kaitabha/script.js` drafted & retimed to 111s; raga *Malkauns*; formless Yoga-nidra light; zero gore; **Orion TTS 9/9 clips DONE**). Only 9 plates needed (via SuperGrok Imagine or image quota reset) before GATE C + live ship.
+- [x] **Ep 02 *Madhu and Kaitabha*** — shipped & **LIVE** (`2026-12-08`, `js/episodes.js` `status: "live"`, 9 plates + poster + thumbs, Orion narration `orion-00…08`, 111s, raga *Malkauns*, formless Yoga-nidra light, zero gore).
+- [ ] **Ep 03 *The Light of the Gods*** — next weekly sprint (first appearance of the Devi in form; raga *Durga*).
 - [ ] Pipeline tools added (`run_episode.py`, `retime_beats.py`, `optimize_stills.py`, `export_video.py`, `tools/tests/`).
 
 ## Done

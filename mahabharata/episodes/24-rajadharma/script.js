@@ -57,8 +57,8 @@ export const EPISODE = {
   end: {
     title: "End of Episode 24",
     line: "The grandsire will go on teaching for many days, until the sun turns north.",
-    next: "index.html",
-    nextLabel: "All episodes",
+    next: "play.html?ep=25",
+    nextLabel: "Next: Ep 25 · The Northern Sun",
   },
   palette: {
     cloth: "#cdb88e",

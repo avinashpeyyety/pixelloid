@@ -1,0 +1,49 @@
+{
+  "stills_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/25-northern-sun/stills",
+  "poster_source": "plate-ascent.jpg",
+  "master_refs": [
+    "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/24-rajadharma/stills/plate-arrive.jpg",
+    "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/24-rajadharma/stills/plate-bless.jpg"
+  ],
+  "grok_style": "Warm classical Indian storybook gouache painting in 3:2 aspect ratio framed inside a hand-carved warm brown wood-and-lotus cartouche border with lotus medallions at the four corners and top/bottom center. Soft sunlit golden dawn sky over the grassy Kurukshetra meadow and gentle stream, expressive dignified human warmth, painterly brushwork, family-friendly, ZERO gore, ZERO blood, NO text. Bhishma wears engraved silver chest armor, white-silver crown, and white dhoti, reclining peacefully on a golden arrow bed beneath a white cloth canopy on four gold poles with his silver bow resting beside the bed. Krishna has soft pale-blue skin, wavy black hair with a single peacock feather, pink-and-white flower garland, and yellow silk dhoti.",
+  "gemini_style": "Refine the Stage 1 Grok Imagine base composition so it matches the EXACT visual DNA of Official Series Master References 1 & 2: keep Grok Imagine's warm painterly gouache atmosphere and staging, lock the EXACT hand-carved brown lotus-wood cartouche border edge-to-edge (3:2, ZERO orange or white sidebars, ZERO text, ZERO gore), and lock the EXACT character designs from References 1 & 2 (Bhishma in silver armor + white dhoti under the 4-pole white canopy on his golden arrow bed with silver bow beside him; Krishna with pale-blue skin, peacock feather, flower garland, yellow silk dhoti; Yudhishthira & Pandavas in white-and-gold dhotis; EVERY human has strictly TWO arms).",
+  "qa_rules": "1) Exact 3:2 frame filled edge-to-edge with the hand-carved brown lotus-wood cartouche border (no blank sidebars). 2) Every human has strictly two arms. 3) Zero gore, zero blood, zero text/letters. 4) Warm Indian storybook gouache style matching Ep 24.",
+  "plates": [
+    {
+      "file": "plate-winter.jpg",
+      "scene": "Dawn over the quiet misty green meadow and gentle stream of Kurukshetra as the warm golden winter sun rises northward above distant trees and saffron banners. Under the white cloth canopy on four gold poles, white-bearded Bhishma in silver armor rests serenely on his golden arrow bed surrounded by marigolds and soft morning mist."
+    },
+    {
+      "file": "plate-return.jpg",
+      "scene": "In golden dawn light across the grassy meadow of Kurukshetra, pale-blue Krishna (with peacock feather, flower garland, yellow silk dhoti), King Yudhishthira, his four Pandava brothers, and robed sages walk reverently carrying marigold garlands and brass bowls of sandalwood toward Bhishma reclining peacefully under his white canopy."
+    },
+    {
+      "file": "plate-question.jpg",
+      "scene": "Close warm emotional composition beside the white-canopied golden arrow bed at sunrise: King Yudhishthira (in white-and-gold dhoti and slim gold diadem) kneels with folded palms beside Bhishma in silver armor, asking a quiet sacred question while gentle sandalwood incense curls into the golden morning air."
+    },
+    {
+      "file": "plate-names.jpg",
+      "scene": "Reclining serenely on his golden arrow bed under the white canopy, Bhishma gestures reverently with a warm radiant smile toward pale-blue Krishna standing bathed in soft golden sunrise light, while the five Pandavas sit on the grass with folded palms listening in awe as Bhishma sings the thousand names of Vishnu."
+    },
+    {
+      "file": "plate-blessing.jpg",
+      "scene": "Wide reverent tableau of the quiet sunlit meadow feeling like an open-air temple: Krishna, the five Pandavas, and white-bearded sages sit peacefully in a semicircle on the green grass around Bhishma's marigold-draped arrow bed under the white canopy as warm morning rays stream through drifting mist."
+    },
+    {
+      "file": "plate-farewell.jpg",
+      "scene": "Intimate tender moment beside the white-canopied arrow bed at dawn: pale-blue Krishna (in yellow silk dhoti, peacock feather, flower garland, strictly two arms) leans gently toward Bhishma with a compassionate smile and his right hand raised in blessing (abhaya mudra), while Bhishma (in silver armor, strictly two arms folded peacefully) gazes back in serene gratitude."
+    },
+    {
+      "file": "plate-counsel.jpg",
+      "scene": "Bhishma reclining calmly under his white canopy looks with grandfatherly love upon the five Pandava brothers kneeling together on the grass around his arrow bed with folded hands and glistening eyes in warm golden morning light."
+    },
+    {
+      "file": "plate-ascent.jpg",
+      "scene": "Sacred transcendent climax at dawn: Bhishma rests peacefully with closed eyes on his golden arrow bed beneath the white canopy as a pure radiant golden flame rises like a star straight upward from above his crown into the luminous warm sunrise sky, while Krishna and the five Pandavas gaze upward with folded hands."
+    },
+    {
+      "file": "plate-ganga.jpg",
+      "scene": "Poetic closing tableau: Petals of lotus and marigold drift gently down from the warm golden sky onto the peaceful banks of the shimmering river Ganga, where glowing morning mist rises over the water as Krishna and the five Pandavas stand with folded hands in solemn farewell."
+    }
+  ]
+}

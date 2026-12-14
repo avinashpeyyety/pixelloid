@@ -5,7 +5,7 @@
 - **Narration: Orion only** (Avinash 2026-11-02, `config/narrator.json`). Every episode is narrated by Grok TTS `orion` via `tools/render_orion_voice.sh` (xAI API, ~2¢ per episode). Kokoro `bm_george` and macOS `say` are retired as narrators. GATE D install FAILs any episode whose `voice_id` is not `orion`.
 - **Never re-synthesize narration for an existing episode.** Re-renders (plates, resolution, Blender, retime) reuse the existing `audio/*.mp3`; `render_orion_voice.py` refuses to overwrite clips without `--force` (Avinash's OK only). All of Ep 01–24 are `orion_locked_episodes`.
 - **Do not reopen shipped episodes** (the 01–08 rewrite ladder and the new-resolution re-render are closed) without a ticket from Avinash naming the episode.
-- **Run order:** `docs/PIPELINE_CHECKLIST.md` → "Routine run order". The ship record is written by `tools/ship_record.py` inside the merge commit; one push to `main`.
+- **Run order:** `docs/PIPELINE_CHECKLIST.md` → "Routine run order". For automated plate creation, use the dual-engine pipeline `tools/render_plates_dual.py <dual-manifest.json>` (Stage 1 Grok Imagine 2.0 base composition → Stage 2 Gemini 3 Pro reference-lock to official series masters & carved lotus-wood border → Stage 3 Gemini 3.1 Flash Lite visual QA). The ship record is written by `tools/ship_record.py` inside the merge commit; one push to `main`.
 
 ## Now
 - [ ] **Active sprint board:** [`docs/SPRINT_PLAN.md`](docs/SPRINT_PLAN.md) — Track B (Ep 15+ factory).

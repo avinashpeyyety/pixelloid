@@ -1,49 +1,110 @@
 {
+  "episode_title": "Markandeya Purana Ep 02 — Madhu and Kaitabha",
+  "mode": "locked_2k",
+  "max_retries": 2,
   "stills_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/02-madhu-kaitabha/stills",
   "poster_source": "plate-light.jpg",
-  "master_refs": [
-    "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/01-king-and-merchant/stills/plate-ashram.jpg",
-    "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/01-king-and-merchant/stills/plate-mahamaya.jpg"
-  ],
-  "grok_style": "Warm classical Indian storybook gouache painting in 3:2 aspect ratio framed inside a hand-carved warm brown wood-and-lotus cartouche border with lotus medallions at the four corners and top/bottom center. Rich soft painterly gouache brushwork (NOT neon CGI or harsh digital space art), deep luminous twilight-indigo and burnished gold palette, devotional, warm, family-friendly, ZERO blood, ZERO gore, ZERO skulls, NO text. The Goddess Mahamaya / Yoga-nidra MUST remain FORMLESS pure radiant golden lotus light (NEVER a humanoid female figure).",
-  "gemini_style": "Refine the Stage 1 Grok Imagine base composition so it matches the EXACT visual DNA of Official Series Master References 1 & 2: keep Grok Imagine's warm painterly Indian storybook gouache brushwork and dramatic staging, lock the EXACT hand-carved brown lotus-wood cartouche border edge-to-edge (3:2, ZERO sidebars, ZERO text, ZERO gore, ZERO skulls), keep Mahamaya strictly as FORMLESS golden lotus radiance (NEVER a human figure), and match Sage Medhas, King Suratha (blue shawl, gold crown), and Merchant Samadhi (ochre shawl, white turban) from References 1 & 2 where they appear.",
-  "qa_rules": "1) Exact 3:2 frame filled edge-to-edge with the hand-carved brown lotus-wood cartouche border. 2) Zero blood, zero gore, zero skulls, zero text/letters. 3) Mahamaya / Yoga-nidra is strictly formless golden light/lotus (no humanoid goddess figure). 4) Warm painterly Indian storybook gouache matching Ep 01.",
+  "locks": {
+    "field_master": {
+      "label": "OFFICIAL STYLE & FRAME MASTER (Premium Amar Chitra painted-comic gouache illustration with refined dark ink linework, luminous classical palette, and carved warm brown wood-and-lotus cartouche border integrated edge-to-edge — DO NOT copy any battlefield figures from this style ref)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/02-madhu-kaitabha/stills/_locks/field-master.jpg"
+    },
+    "vishnu_master": {
+      "label": "EP 02 VISHNU & COSMIC OCEAN LOCK (exact four-armed pale-blue Lord Vishnu in yellow silk pitambar dhoti, tall golden crown, kaustubha jewel, lotus garland, resting on white-and-gold coils of majestic multi-hooded serpent Ananta Shesha upon the twilight-indigo cosmic ocean)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/02-madhu-kaitabha/stills/_locks/vishnu02-master.jpg"
+    },
+    "ashram_master": {
+      "label": "HERMITAGE SCENE MASTER (peaceful sunlit forest ashram under great banyan tree, thatched huts, lotus pond, spotted deer and calm tiger resting peacefully together)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/02-madhu-kaitabha/stills/_locks/ashram01-master.jpg"
+    },
+    "medhas": {
+      "label": "SAGE MEDHAS CHARACTER LOCK (kind elderly bearded rishi with white hair bun, red-white tilak, rudraksha beads, cream dhoti and shoulder shawl, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/02-madhu-kaitabha/stills/_locks/medhas.jpg"
+    },
+    "suratha": {
+      "label": "KING SURATHA CHARACTER LOCK (dignified bearded/mustached king in tall gold crown, royal blue shawl, cream-gold dhoti, gold jewelry, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/02-madhu-kaitabha/stills/_locks/suratha.jpg"
+    },
+    "samadhi": {
+      "label": "MERCHANT SAMADHI CHARACTER LOCK (gentle middle-aged merchant with mustache, white turban, warm ochre-yellow shawl, cream dhoti, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/02-madhu-kaitabha/stills/_locks/samadhi.jpg"
+    }
+  },
+  "style_prefix": "Premium Amar Chitra / classical Indian painted-comic gouache illustration, native 3:2 landscape canvas at 2K high detail. Carved warm brown wood-and-lotus cartouche border with lotus medallions at the four corners and top/bottom center integrated edge-to-edge (ZERO white or orange sidebars). Crisp hand-inked linework, luminous classical gouache brushwork (NOT neon CGI or harsh digital space art). Devotional, mythic, family-friendly: ZERO blood, ZERO gore, ZERO skulls, ZERO wounds, ZERO text/letters/watermarks. Whenever the Goddess Mahamaya / Yoga-nidra is depicted, she MUST appear strictly as FORMLESS pure radiant golden lotus light (NEVER a humanoid female figure).",
+  "qa_rules": "1) Full 3:2 frame filled edge-to-edge with carved brown lotus-wood cartouche border (no blank sidebars). 2) Exact figure count and exact cast ONLY (ZERO unrequested ashram characters on cosmic ocean plates!). 3) Lord Vishnu has 4 arms where specified; all other beings (Brahma/asuras/mortals) have strictly 2 arms unless Brahma has 4 serene classical arms. 4) Mahamaya / Yoga-nidra is strictly FORMLESS golden light/lotus (NEVER a humanoid goddess). 5) Zero blood, zero gore, zero skulls, zero text.",
   "plates": [
     {
       "file": "plate-ocean.jpg",
-      "scene": "The vast quiet primordial cosmic ocean painted in soft twilight-indigo and warm gold gouache under gentle stars. Upon the gleaming white-and-gold coils of the majestic multi-hooded cosmic serpent Ananta Shesha, four-armed pale-blue Lord Vishnu wearing yellow silk dhoti and golden crown rests peacefully with eyes closed in deep Yoga-sleep."
+      "export_lock": "vishnu02-master.jpg",
+      "refs": ["field_master"],
+      "cast": ["Lord Vishnu (4 arms)"],
+      "expected_people_count": 1,
+      "forbid": ["Sage Medhas", "King Suratha", "Merchant Samadhi", "ashram", "trees", "land", "island", "shore", "Brahma", "asuras", "humanoid goddess"],
+      "scene": "Vast quiet primordial cosmic ocean stretching to the horizon in deep twilight-indigo and burnished gold gouache under gentle stars (pure endless ocean, ZERO land or islands). Resting serenely upon the gleaming white-and-gold coils of the majestic multi-hooded cosmic serpent Ananta Shesha is four-armed pale-blue Lord Vishnu wearing tall golden crown, saffron-yellow silk pitambar dhoti, crimson sash, and lotus garland, his eyes peacefully closed in deep Yoga-sleep (Yoga-nidra), with golden mace and conch resting calmly nearby. Only Lord Vishnu is present."
     },
     {
       "file": "plate-lotus.jpg",
-      "scene": "Rising gracefully from sleeping Lord Vishnu on the calm twilight ocean is a luminous golden stem crowned by a great open pink-and-gold lotus. Seated serenely upon its petals is four-faced Lord Brahma in white-and-saffron robes holding palm-leaf Vedas, meditating gently under soft starlight."
+      "refs": ["vishnu_master", "field_master"],
+      "cast": ["Lord Vishnu (4 arms)", "Lord Brahma"],
+      "expected_people_count": 2,
+      "forbid": ["Sage Medhas", "King Suratha", "Merchant Samadhi", "ashram", "land", "island", "shore", "asuras", "humanoid goddess"],
+      "scene": "Pure endless twilight-indigo cosmic ocean (matching the Vishnu & Cosmic Ocean Lock, ZERO land or islands). Below, four-armed pale-blue Lord Vishnu sleeps peacefully upon Ananta Shesha's coils. Rising gracefully from Vishnu's navel is a luminous golden stem crowned by a grand open pink-and-gold lotus. Seated serenely upon the lotus petals is dignified four-faced Lord Brahma in white-and-saffron robes holding palm-leaf Vedas, meditating peacefully under soft starlight. Strictly two divine figures (Vishnu below, Brahma on the lotus)."
     },
     {
       "file": "plate-asuras.jpg",
-      "scene": "Out of the rolling twilight-indigo ocean waves stride two towering crowned mythical giants (asuras Madhu and Kaitabha, each with strictly two arms, ornate bronze-and-gold armor, billowing crimson cloaks), advancing boldly across the water toward the distant glowing lotus where Brahma sits."
+      "refs": ["field_master"],
+      "cast": ["Madhu (2 arms)", "Kaitabha (2 arms)", "Lord Brahma"],
+      "expected_people_count": 3,
+      "forbid": ["Sage Medhas", "King Suratha", "Merchant Samadhi", "ashram", "land", "island", "skulls", "blood", "gore", "humanoid goddess"],
+      "scene": "Dramatic mythic storybook scene across the rolling twilight-indigo cosmic ocean (ZERO land or islands). Striding boldly across the foaming waves in the foreground are two towering crowned mythical giants, the asuras Madhu and Kaitabha — each with strictly two arms, ornate engraved bronze-and-gold armor, billowing crimson cloaks, and fierce determined expressions — advancing toward the glowing pink-and-gold lotus in the upper distance where four-faced Lord Brahma sits in white-and-saffron robes. Exactly three figures total (Madhu, Kaitabha, and distant Brahma)."
     },
     {
       "file": "plate-prayer.jpg",
-      "scene": "Close devotional storybook painting of four-faced Lord Brahma seated on his glowing pink-and-gold lotus above the quiet ocean, folding his hands in earnest prayer and gazing upward into the starry twilight sky as soft golden ripples of sacred chant glow around him."
+      "refs": ["field_master"],
+      "cast": ["Lord Brahma"],
+      "expected_people_count": 1,
+      "forbid": ["Sage Medhas", "King Suratha", "Merchant Samadhi", "ashram", "land", "island", "Vishnu", "asuras", "humanoid goddess"],
+      "scene": "Devotional close-medium classical Indian storybook painting of dignified bearded four-faced Lord Brahma (in white-and-saffron robes and golden crown) seated upon his glowing pink-and-gold lotus above the vast dark-indigo starry cosmic sea (ZERO land). Brahma folds his palms together in earnest prayer and gazes upward into the starry twilight sky as soft golden ripples of sacred Vedic chant shimmer around him. Strictly one figure (Brahma alone)."
     },
     {
       "file": "plate-hymn.jpg",
-      "scene": "Ethereal painterly vision answering Brahma's hymn over the cosmic sea: a vast luminous FORMLESS golden lotus of pure light (matching the glowing sky-lotus in Reference 2, strictly NO human figure) blooms gently between midnight stars and the first warm saffron edge of dawn."
+      "refs": ["field_master"],
+      "cast": [],
+      "expected_people_count": 0,
+      "forbid": ["ANY human figure", "ANY humanoid goddess", "Sage Medhas", "King Suratha", "Merchant Samadhi", "Vishnu", "Brahma", "asuras", "land", "island"],
+      "scene": "Purely ethereal, transcendent cosmic sky-and-ocean painting answering Brahma's hymn (ZERO human or humanoid figures anywhere): above the vast calm twilight-indigo cosmic sea, a magnificent FORMLESS golden lotus of pure radiant light blooms gently in the starry heavens between midnight indigo and the first warm saffron-gold horizon of dawn, sending soft shimmering golden rays down across the tranquil water."
     },
     {
       "file": "plate-light.jpg",
-      "scene": "A breathtaking ribbon of pure FORMLESS golden radiance (Yoga-nidra / Mahamaya, strictly NO humanoid figure) rises gracefully from the brow of resting four-armed Lord Vishnu on Ananta Shesha's coils into a glowing golden sky-lotus, illuminating the twilight ocean as Vishnu peacefully opens his luminous eyes."
+      "refs": ["vishnu_master", "field_master"],
+      "cast": ["Lord Vishnu (4 arms)"],
+      "expected_people_count": 1,
+      "forbid": ["Sage Medhas", "King Suratha", "Merchant Samadhi", "ashram", "land", "island", "shore", "trees", "humanoid goddess", "asuras", "Brahma"],
+      "scene": "Pure endless twilight-indigo cosmic ocean stretching to the horizon on BOTH left and right sides (matching the Vishnu & Cosmic Ocean Lock — strictly ZERO land, ZERO shore, ZERO islands, ZERO bystanders). Upon the gleaming coils of multi-hooded Ananta Shesha rests four-armed pale-blue Lord Vishnu in golden crown and saffron-yellow silk dhoti. A breathtaking luminous ribbon of FORMLESS golden radiance (Yoga-nidra / Mahamaya, strictly NO humanoid figure) rises gracefully from Vishnu's brow and eyes up into a glowing golden sky-lotus, illuminating the starry ocean as Lord Vishnu peacefully opens his radiant eyes. Strictly one figure (Lord Vishnu alone)."
     },
     {
       "file": "plate-contest.jpg",
-      "scene": "Radiant four-armed pale-blue Lord Vishnu stands tall in yellow silk upon the rolling twilight waves, meeting the two towering crowned giants Madhu and Kaitabha in a grand mythic non-gory contest of swirling golden divine light and foaming waves under the starry sky."
+      "refs": ["vishnu_master", "field_master"],
+      "cast": ["Lord Vishnu (4 arms)", "Madhu (2 arms)", "Kaitabha (2 arms)"],
+      "expected_people_count": 3,
+      "forbid": ["Sage Medhas", "King Suratha", "Merchant Samadhi", "ashram", "land", "island", "blood", "gore", "skulls", "humanoid goddess"],
+      "scene": "Grand mythic non-violent storybook tableau upon the rolling twilight-indigo cosmic waves (ZERO land or islands). Radiant four-armed pale-blue Lord Vishnu (matching the Vishnu & Cosmic Ocean Lock: golden crown, yellow silk dhoti, glowing golden chakra and mace) stands tall and serene upon the foaming waves, meeting the two towering bronze-armored giants Madhu and Kaitabha (each with strictly two arms and crimson cloaks) amid swirling arcs of golden divine light and sea spray under the starry sky. Strictly three figures total."
     },
     {
       "file": "plate-boon.jpg",
-      "scene": "Mythic, gentle, non-violent spiritual resolution: Radiant Lord Vishnu stands serene in warm golden light above the calm cosmic waters, lifting the two giants' forms upward into a dazzling shower of golden stars and dissolving luminous mist while Brahma watches in grateful relief from his lotus."
+      "refs": ["vishnu_master", "field_master"],
+      "cast": ["Lord Vishnu (4 arms)", "Lord Brahma", "Madhu", "Kaitabha"],
+      "expected_people_count": 4,
+      "forbid": ["Sage Medhas", "King Suratha", "Merchant Samadhi", "ashram", "land", "island", "blood", "gore", "severed heads", "humanoid goddess"],
+      "scene": "Mythic, gentle, non-violent spiritual climax over the calm starry cosmic ocean (ZERO land or islands). Radiant four-armed pale-blue Lord Vishnu (matching the Vishnu & Cosmic Ocean Lock) stands majestic in warm golden light above the waters, raising the two giants Madhu and Kaitabha gently upward as their forms dissolve into a dazzling shower of golden stars and luminous mist, while four-faced Lord Brahma watches in peaceful relief from his glowing lotus in the distance. Exactly four mythic figures."
     },
     {
       "file": "plate-dawn.jpg",
-      "scene": "Warm golden sunrise over the peaceful forest hermitage from Reference 1 & 2: bearded Sage Medhas (white bun, rudraksha beads, tilak) sits beneath the great banyan tree with deer and tiger resting peacefully nearby, finishing the tale to King Suratha (blue shawl, gold crown) and Merchant Samadhi (ochre shawl, white turban) as a glowing golden lotus fades softly in the morning sky."
+      "refs": ["medhas", "suratha", "samadhi", "ashram_master", "field_master"],
+      "cast": ["Sage Medhas", "King Suratha", "Merchant Samadhi"],
+      "expected_people_count": 3,
+      "forbid": ["Lord Vishnu", "Lord Brahma", "asuras", "cosmic ocean", "humanoid goddess", "extra people"],
+      "scene": "Warm golden sunrise over the peaceful forest hermitage (matching the Hermitage Scene Master: great banyan tree, thatched huts, lotus pond, spotted deer and calm tiger resting peacefully nearby). Seated beneath the banyan tree on the left is elderly white-bearded Sage Medhas (matching the Medhas lock: white bun, tilak, rudraksha beads, cream robes) finishing the sacred story with a serene gesture. Seated respectfully facing him on the right with folded palms are King Suratha (matching the Suratha lock: gold crown, royal blue shawl) and Merchant Samadhi (matching the Samadhi lock: white turban, ochre-yellow shawl), while a soft glowing FORMLESS golden lotus fades gently in the warm morning sky above the trees. Strictly three men total."
     }
   ]
 }

@@ -1,49 +1,109 @@
 {
+  "episode_title": "Mahabharata Ep 25 — The Northern Sun",
+  "mode": "locked_2k",
+  "max_retries": 2,
   "stills_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/25-northern-sun/stills",
   "poster_source": "plate-ascent.jpg",
-  "master_refs": [
-    "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/24-rajadharma/stills/plate-arrive.jpg",
-    "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/24-rajadharma/stills/plate-bless.jpg"
-  ],
-  "grok_style": "Warm classical Indian storybook gouache painting in 3:2 aspect ratio framed inside a hand-carved warm brown wood-and-lotus cartouche border with lotus medallions at the four corners and top/bottom center. Soft sunlit golden dawn sky over the grassy Kurukshetra meadow and gentle stream, expressive dignified human warmth, painterly brushwork, family-friendly, ZERO gore, ZERO blood, NO text. Bhishma wears engraved silver chest armor, white-silver crown, and white dhoti, reclining peacefully on a golden arrow bed beneath a white cloth canopy on four gold poles with his silver bow resting beside the bed. Krishna has soft pale-blue skin, wavy black hair with a single peacock feather, pink-and-white flower garland, and yellow silk dhoti.",
-  "gemini_style": "Refine the Stage 1 Grok Imagine base composition so it matches the EXACT visual DNA of Official Series Master References 1 & 2: keep Grok Imagine's warm painterly gouache atmosphere and staging, lock the EXACT hand-carved brown lotus-wood cartouche border edge-to-edge (3:2, ZERO orange or white sidebars, ZERO text, ZERO gore), and lock the EXACT character designs from References 1 & 2 (Bhishma in silver armor + white dhoti under the 4-pole white canopy on his golden arrow bed with silver bow beside him; Krishna with pale-blue skin, peacock feather, flower garland, yellow silk dhoti; Yudhishthira & Pandavas in white-and-gold dhotis; EVERY human has strictly TWO arms).",
-  "qa_rules": "1) Exact 3:2 frame filled edge-to-edge with the hand-carved brown lotus-wood cartouche border (no blank sidebars). 2) Every human has strictly two arms. 3) Zero gore, zero blood, zero text/letters. 4) Warm Indian storybook gouache style matching Ep 24.",
+  "locks": {
+    "krishna": {
+      "label": "KRISHNA CHARACTER LOCK (pale silvery dusty-blue skin, long loose dark curls, slim gold band with single peacock feather, white U-tilak, jasmine-rose flower garland, saffron-yellow pitambar dhoti, crimson sash, strictly 2 arms, on foot, no flute)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/25-northern-sun/stills/_locks/krishna.jpg"
+    },
+    "pandavas": {
+      "label": "FIVE PANDAVAS GROUP LOCK (exact 5 brothers: Nakula clean-shaven twin in cream+saffron; Bhima huge with curled mustache, topknot+gold circlet, gold-green engraved armor, red sash, mace; Yudhishthira simple gold diadem, modest mustache, cream-white royal dhoti; Arjuna tall gold crown, mustache, quiver, Gandiva; Sahadeva clean-shaven twin in cream+saffron — strictly 2 arms each)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/25-northern-sun/stills/_locks/pandavas24.jpg"
+    },
+    "yudhishthira": {
+      "label": "YUDHISHTHIRA CHARACTER LOCK (calm noble face, modest mustache, simple gold diadem, cream-white royal dhoti and angavastram, gold sash, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/25-northern-sun/stills/_locks/yudhishthira.jpg"
+    },
+    "bhishma": {
+      "label": "BHISHMA CHARACTER LOCK (noble aged Kuru grandsire with long flowing white hair, full white warrior beard, engraved silver-white chest armor, silver Kuru diadem, pale cream dhoti, reclining peacefully on upright golden arrow bed, silver bow resting beside bed, strictly 2 arms, zero blood/wounds)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/25-northern-sun/stills/_locks/bhishma.jpg"
+    },
+    "kuru_master": {
+      "label": "KURUKSHETRA SCENE MASTER (quiet grassy riverbank meadow, white cloth canopy on four slim gold poles over bed of upright golden arrows, small clear river with reeds, faint saffron banners on distant horizon)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/25-northern-sun/stills/_locks/kuru24-master.jpg"
+    },
+    "field_master": {
+      "label": "OFFICIAL STYLE & FRAME MASTER (Premium Amar Chitra painted-comic gouache illustration with refined dark ink linework, engraved armor detail, warm golden-hour palette, and carved warm brown wood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/25-northern-sun/stills/_locks/field-master.jpg"
+    }
+  },
+  "style_prefix": "Premium Amar Chitra / classical Indian painted-comic gouache illustration, native 3:2 landscape canvas at 2K high detail. Carved warm brown wood-and-lotus cartouche border with lotus medallions at the four corners and top/bottom center integrated edge-to-edge (ZERO white or orange sidebars). Heroic medium framing with crisp ink linework, finely engraved armor, rich warm golden-dawn brushwork. Not photoreal, not CGI, not 16:9. Family-friendly: ZERO blood, ZERO gore, ZERO wounds, ZERO bodies, ZERO text/letters/watermarks. Every person has strictly TWO arms and TWO hands.",
+  "qa_rules": "1) Full 3:2 frame filled edge-to-edge with carved brown lotus-wood cartouche border (no blank sidebars). 2) Exact figure count and exact named cast only (no missing Pandavas, no unrequested extra people). 3) Strictly two arms per human. 4) Zero gore, zero blood, zero text/letters. 5) Crisp Amar Chitra painted-comic gouache matching the attached _locks/.",
   "plates": [
     {
       "file": "plate-winter.jpg",
-      "scene": "Dawn over the quiet misty green meadow and gentle stream of Kurukshetra as the warm golden winter sun rises northward above distant trees and saffron banners. Under the white cloth canopy on four gold poles, white-bearded Bhishma in silver armor rests serenely on his golden arrow bed surrounded by marigolds and soft morning mist."
+      "refs": ["bhishma", "kuru_master", "field_master"],
+      "cast": ["Bhishma"],
+      "expected_people_count": 1,
+      "forbid": ["Krishna", "Yudhishthira", "Arjuna", "Bhima", "Nakula", "Sahadeva", "sages", "soldiers", "women"],
+      "scene": "Serene wide dawn tableau of the quiet misty green riverbank meadow of Kurukshetra from the Kurukshetra Scene Master as the warm golden winter sun rises northward above distant trees and faint saffron banners. Alone under the white cloth canopy on four slim gold poles, aged white-bearded Bhishma (matching the Bhishma lock: silver-white engraved armor, silver Kuru diadem, pale cream dhoti) reclines peacefully on his upright golden arrow bed draped with marigold garlands, his silver bow resting beside the bed in soft morning mist. Clear golden-dawn daylight. Only Bhishma is present."
     },
     {
       "file": "plate-return.jpg",
-      "scene": "In golden dawn light across the grassy meadow of Kurukshetra, pale-blue Krishna (with peacock feather, flower garland, yellow silk dhoti), King Yudhishthira, his four Pandava brothers, and robed sages walk reverently carrying marigold garlands and brass bowls of sandalwood toward Bhishma reclining peacefully under his white canopy."
+      "refs": ["krishna", "kuru_master", "pandavas", "bhishma", "field_master"],
+      "cast": ["Krishna", "Yudhishthira", "Arjuna", "Bhima", "Nakula", "Sahadeva", "Bhishma"],
+      "expected_people_count": 7,
+      "forbid": ["extra unnamed sages", "soldiers", "women", "Drona", "more than 7 people", "fewer than 7 people"],
+      "scene": "Heroic medium-wide dawn scene on the quiet grassy riverbank of Kurukshetra (matching the Kurukshetra Scene Master). On the left in warm golden morning light walk Krishna (matching the Krishna lock: pale silvery dusty-blue skin, single peacock feather, jasmine-rose garland, saffron-yellow dhoti, on foot) and ALL FIVE Pandava brothers (matching the Five Pandavas Group Lock: Yudhishthira in simple gold diadem and cream-white dress carrying a marigold garland, Arjuna in tall gold crown with quiver, big Bhima in gold-green armor with topknot and mace, and clean-shaven young twins Nakula and Sahadeva in cream and saffron carrying sandalwood bowls). On the right under the white 4-pole canopy, Bhishma (matching the Bhishma lock in silver armor) reclines peacefully on his golden arrow bed and raises his right hand in warm welcome. Exactly seven men total (Krishna + 5 Pandavas + Bhishma)."
     },
     {
       "file": "plate-question.jpg",
-      "scene": "Close warm emotional composition beside the white-canopied golden arrow bed at sunrise: King Yudhishthira (in white-and-gold dhoti and slim gold diadem) kneels with folded palms beside Bhishma in silver armor, asking a quiet sacred question while gentle sandalwood incense curls into the golden morning air."
+      "refs": ["yudhishthira", "bhishma", "kuru_master", "field_master"],
+      "cast": ["Yudhishthira", "Bhishma"],
+      "expected_people_count": 2,
+      "forbid": ["Krishna", "Arjuna", "Bhima", "Nakula", "Sahadeva", "sages", "soldiers"],
+      "scene": "Warm intimate medium shot beside the white-canopied golden arrow bed on the sunlit Kurukshetra meadow. On the left, King Yudhishthira (matching the Yudhishthira lock: calm noble face, modest mustache, simple gold diadem, cream-white royal dhoti and angavastram) kneels respectfully on the grass with palms folded in namaste, asking a sacred question. On the right, white-bearded Bhishma (matching the Bhishma lock: silver engraved armor, silver diadem, pale cream dhoti) reclines serenely on his upright golden arrow bed, gazing back with grandfatherly warmth while gentle sandalwood incense curls into the golden morning air. Strictly two men only."
     },
     {
       "file": "plate-names.jpg",
-      "scene": "Reclining serenely on his golden arrow bed under the white canopy, Bhishma gestures reverently with a warm radiant smile toward pale-blue Krishna standing bathed in soft golden sunrise light, while the five Pandavas sit on the grass with folded palms listening in awe as Bhishma sings the thousand names of Vishnu."
+      "refs": ["krishna", "pandavas", "bhishma", "kuru_master", "field_master"],
+      "cast": ["Krishna", "Yudhishthira", "Arjuna", "Bhima", "Nakula", "Sahadeva", "Bhishma"],
+      "expected_people_count": 7,
+      "forbid": ["extra sages", "soldiers", "women", "fewer than 5 Pandavas"],
+      "scene": "Heroic devotional tableau at sunrise beside the Kurukshetra canopy. On the right under the white 4-pole canopy, Bhishma (matching the Bhishma lock in silver armor) reclines serenely on his golden arrow bed, smiling radiantly and gesturing reverently with one open hand toward Krishna as he chants the thousand names of Vishnu. Standing bathed in warm golden dawn light on the left is Krishna (matching the Krishna lock: pale dusty-blue skin, single peacock feather, flower garland, saffron-yellow dhoti) with a serene compassionate smile. Seated reverently in a neat arc on the grass between and beside them with folded palms are ALL FIVE Pandava brothers (matching the Five Pandavas Group Lock: Yudhishthira, Arjuna, big Bhima in gold-green armor, and the twins Nakula and Sahadeva). Exactly seven men total."
     },
     {
       "file": "plate-blessing.jpg",
-      "scene": "Wide reverent tableau of the quiet sunlit meadow feeling like an open-air temple: Krishna, the five Pandavas, and white-bearded sages sit peacefully in a semicircle on the green grass around Bhishma's marigold-draped arrow bed under the white canopy as warm morning rays stream through drifting mist."
+      "refs": ["krishna", "pandavas", "bhishma", "kuru_master", "field_master"],
+      "cast": ["Krishna", "Yudhishthira", "Arjuna", "Bhima", "Nakula", "Sahadeva", "Bhishma"],
+      "expected_people_count": 7,
+      "forbid": ["extra crowds", "soldiers", "women", "fewer than 5 Pandavas"],
+      "scene": "Serene wide temple-like morning tableau on the sunlit grassy bank of Kurukshetra. Under the white 4-pole canopy on the right, Bhishma (matching the Bhishma lock in silver armor) lies peacefully on his marigold-draped golden arrow bed. Seated calmly in a quiet semicircle on the grass facing him with folded hands are Krishna (matching the Krishna lock in yellow silk dhoti and peacock feather) and ALL FIVE Pandava brothers (matching the Five Pandavas Group Lock: Yudhishthira, Arjuna, Bhima, Nakula, and Sahadeva), bathed in soft golden sunbeams streaming through drifting morning mist over the river. Exactly seven men total."
     },
     {
       "file": "plate-farewell.jpg",
-      "scene": "Intimate tender moment beside the white-canopied arrow bed at dawn: pale-blue Krishna (in yellow silk dhoti, peacock feather, flower garland, strictly two arms) leans gently toward Bhishma with a compassionate smile and his right hand raised in blessing (abhaya mudra), while Bhishma (in silver armor, strictly two arms folded peacefully) gazes back in serene gratitude."
+      "refs": ["krishna", "bhishma", "kuru_master", "field_master"],
+      "cast": ["Krishna", "Bhishma"],
+      "expected_people_count": 2,
+      "forbid": ["Yudhishthira", "Arjuna", "Bhima", "Nakula", "Sahadeva", "sages", "soldiers", "flute"],
+      "scene": "Intimate tender medium close-up beneath the white canopy at golden dawn. Standing at the bedside on the left, Krishna (matching the Krishna lock: pale silvery dusty-blue skin, single peacock feather, jasmine-rose garland, saffron-yellow pitambar dhoti, crimson sash, strictly two arms) leans gently forward with a loving serene smile, his right hand raised in blessing (abhaya mudra) and left hand resting calmly. Reclining on his golden arrow bed on the right, Bhishma (matching the Bhishma lock: silver engraved armor, white beard, strictly two arms folded peacefully over his chest) gazes up at Krishna in deep peace and gratitude. Strictly two men only."
     },
     {
       "file": "plate-counsel.jpg",
-      "scene": "Bhishma reclining calmly under his white canopy looks with grandfatherly love upon the five Pandava brothers kneeling together on the grass around his arrow bed with folded hands and glistening eyes in warm golden morning light."
+      "refs": ["pandavas", "bhishma", "kuru_master", "field_master"],
+      "cast": ["Yudhishthira", "Arjuna", "Bhima", "Nakula", "Sahadeva", "Bhishma"],
+      "expected_people_count": 6,
+      "forbid": ["Krishna", "sages", "soldiers", "women", "fewer than 5 Pandavas"],
+      "scene": "Warm emotional medium-wide tableau under the Kurukshetra dawn sky. On the right under the white 4-pole canopy, Bhishma (matching the Bhishma lock in silver armor and white beard) reclines peacefully on his golden arrow bed, looking with grandfatherly love and blessing upon the five Pandava brothers. Kneeling close together on the grass on the left with folded palms and glistening eyes are ALL FIVE Pandava brothers (matching the Five Pandavas Group Lock: Yudhishthira in simple gold diadem and cream-white robes in front, Arjuna in tall gold crown, big Bhima in gold-green armor with topknot, and clean-shaven young twins Nakula and Sahadeva in cream and saffron). Exactly six men total (no Krishna)."
     },
     {
       "file": "plate-ascent.jpg",
-      "scene": "Sacred transcendent climax at dawn: Bhishma rests peacefully with closed eyes on his golden arrow bed beneath the white canopy as a pure radiant golden flame rises like a star straight upward from above his crown into the luminous warm sunrise sky, while Krishna and the five Pandavas gaze upward with folded hands."
+      "refs": ["krishna", "pandavas", "bhishma", "kuru_master", "field_master"],
+      "cast": ["Krishna", "Yudhishthira", "Arjuna", "Bhima", "Nakula", "Sahadeva", "Bhishma"],
+      "expected_people_count": 7,
+      "forbid": ["fewer than 5 Pandavas", "extra people", "soldiers", "women", "night sky"],
+      "scene": "Sacred transcendent climax at golden dawn on the Kurukshetra riverbank. On the left under the white 4-pole canopy, Bhishma (matching the Bhishma lock: silver engraved armor, silver diadem, pale cream dhoti, silver bow resting on the grass beside the bed) lies serenely with eyes peacefully closed and two hands folded on his chest as a pure radiant golden flame of light rises like a bright star straight upward from above his crown into the luminous warm sunrise sky. Standing reverently in a clear row on the right gazing upward with folded palms are Krishna (matching the Krishna lock: pale dusty-blue skin, peacock feather, yellow dhoti) AND ALL FIVE Pandava brothers clearly visible side-by-side (matching the Five Pandavas Group Lock: Yudhishthira in simple gold diadem, Arjuna in tall gold crown, big Bhima in gold-green armor with topknot, and both clean-shaven twins Nakula and Sahadeva in cream and saffron). Exactly seven men total (Bhishma + Krishna + all 5 Pandavas)."
     },
     {
       "file": "plate-ganga.jpg",
-      "scene": "Poetic closing tableau: Petals of lotus and marigold drift gently down from the warm golden sky onto the peaceful banks of the shimmering river Ganga, where glowing morning mist rises over the water as Krishna and the five Pandavas stand with folded hands in solemn farewell."
+      "refs": ["krishna", "pandavas", "field_master"],
+      "cast": ["Krishna", "Yudhishthira", "Arjuna", "Bhima", "Nakula", "Sahadeva"],
+      "expected_people_count": 6,
+      "forbid": ["Bhishma", "arrow bed", "canopy", "pyre", "fire", "smoke", "sages", "soldiers", "fewer than 5 Pandavas"],
+      "scene": "Poetic closing tableau on the peaceful golden-lit banks of the shimmering river Ganga at sunrise. Pink lotus petals and golden marigold petals drift gently down from the warm dawn sky onto the calm glowing water and rising morning mist. Standing respectfully along the grassy riverbank with folded palms in solemn farewell are Krishna (matching the Krishna lock: pale dusty-blue skin, peacock feather, jasmine-rose garland, saffron-yellow dhoti) AND ALL FIVE Pandava brothers clearly visible side-by-side (matching the Five Pandavas Group Lock: Yudhishthira in simple gold diadem, Arjuna in tall gold crown, big Bhima in gold-green armor with topknot, and both clean-shaven twins Nakula and Sahadeva in cream and saffron). Exactly six men total, serene and devotional."
     }
   ]
 }

@@ -554,9 +554,10 @@
       /* Official mirror check */
       var OFFICIAL = "https://avinashpeyyety.github.io/pixelloid/";
       var host = (location.hostname || "").toLowerCase();
-      var ok = !host || host === "avinashpeyyety.github.io" || host === "localhost" || host === "127.0.0.1";
+      var isLocal = !host || host === "localhost" || host === "127.0.0.1";
+      var ok = isLocal || host === "avinashpeyyety.github.io";
       var framed = false;
-      try { framed = window.top !== window.self; } catch (e) { framed = true; }
+      try { framed = !isLocal && (window.top !== window.self); } catch (e) { framed = true; }
       if (framed) { try { window.top.location.href = OFFICIAL; } catch (e) {} }
       if (!ok || framed) {
         var b = document.createElement("div");

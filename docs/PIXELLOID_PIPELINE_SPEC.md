@@ -64,3 +64,16 @@ Every shipped episode passes:
   - *Mahabharata Ep 25 (`25-northern-sun`):* **8 / 9 done** (`winter`, `return`, `question`, `names`, `blessing`, `farewell`, `counsel`, `ganga`); **1 remaining:** `plate-ascent.jpg`.
   - *Markandeya Ep 02 (`02-madhu-kaitabha`):* **4 / 9 done** (`ocean` + exported `_locks/vishnu02-master.jpg`, `asuras`, `prayer`, `hymn`); **5 remaining:** `plate-lotus.jpg`, `plate-light.jpg`, `plate-contest.jpg`, `plate-boon.jpg`, `plate-dawn.jpg`.
 - **Blocker for final 6 plates:** Standalone `GEMINI_API_KEY` returned `HTTP 402 Payment Required` on 2K; built-in Nano Banana hit its 5-hour capacity window after 12 plates. Ready to complete the final 6 plates and push `pixelloid` once quota resets or `GEMINI_API_KEY` credits are topped up.
+
+
+---
+
+## 7. v2.1 Upgrade — SuperGrok Oil-Realism + Carved Teakwood Lotus Frame (`supergrok_oil_2k`)
+
+**Audit Finding (Ep 05 / 06 / 15 / 24 & Markandeya Ep 01 vs. Nano Banana-only Ep 25 & Ep 02):**
+1. **Native Resolution:** Built-in Nano Banana outputs `1248×832` (upscaled to `1728×1152`, softening fine texture), whereas **SuperGrok (`grok.com/imagine`)** renders **true native `1728×1152`** (`1.05–1.18 MB`).
+2. **Carved Teakwood Lotus Frame:** Every Ep 05 / 06 / 15 / 24 / Markandeya Ep 01 plate shares the pixel-identical carved teakwood lotus border (`12.8%` frame area). Removing `"FORBID: borders"` and keeping the deterministic extracted frame asset (`mahabharata/tools/teak-lotus-frame.png` and `markandeya/tools/teak-lotus-frame.png`) guarantees 100% series-wide visual continuity.
+3. **Style Lock (`OIL_STYLE_LOCK`):** Replace `"gouache & ink"` (which causes comic ink outlines and flatter lighting) with **luminous classical Indian Raja Ravi Varma oil-painted chiaroscuro realism**, volumetric golden-hour rim lighting, atmospheric mist, lifelike anatomy, zero dark ink outlines, and tighter heroic camera staging.
+4. **2-Stage Hybrid Routing (`stage_mode` in `dual-manifest.json`):**
+   - `supergrok_direct` (1–4 figures): Render directly on **SuperGrok (`grok.com/imagine`)** using consumer SuperGrok credits (zero extra `XAI_API_KEY` API spend) + `_locks/` references, ingest via `import_consumer_stills.py`.
+   - `hybrid_i2i` (5+ figures, e.g. `plate-ascent.jpg` with all 5 Pandavas + Krishna + Bhishma): Use Nano Banana strictly as **Stage-1 composition/count lock**, then paint the final native `1728×1152` oil plate in **SuperGrok image-to-image** (and composite `teak-lotus-frame.png` if needed) so both cast accuracy AND museum-plate aura are 100% preserved.

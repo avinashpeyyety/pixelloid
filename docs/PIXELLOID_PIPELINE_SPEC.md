@@ -88,3 +88,24 @@ Every shipped episode passes:
 2. **Pure-Oil `_locks/` Hygiene (Zero Nano Banana Comic-Ink Contamination):**
    - **Never** seed a SuperGrok `_locks/` style or scene master (such as `vishnu02-master.jpg`) from a Nano Banana 1K plate — SuperGrok faithfully reproduces any black comic ink outlines present in the reference image.
    - Always anchor the opening master plate on a verified pure-SuperGrok oil plate (e.g., Ep 05 `plate-answers.jpg`), then promote that clean native `1728 × 1152` SuperGrok render into `_locks/` for downstream continuity beats.
+
+### 8.3 AGY ↔ GrokBot Raw-Asset Relay Protocol (v2.2.1 — Edge Download Handoff)
+
+Because AGY's built-in browser sandbox blocks saving raw binary `blob:` downloads from `grok.com` and caps viewport screenshots at `1024 × 682` (while `assets.grok.com` returns `HTTP 403` without the user's authenticated SuperGrok session), raw full-resolution ingestion uses the following relay:
+
+1. **AGY Generate & Visual QA:** AGY generates plates on SuperGrok, visually verifies composition/style/border, and emits a JSON download manifest:
+   ```json
+   {
+     "series": "mahabharata | markandeya",
+     "episode": "25-northern-sun",
+     "drop_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/_inbox/<series>/<episode>/",
+     "min_width": 1536,
+     "plates": [
+       { "filename": "plate-winter.jpg", "url": "https://assets.grok.com/users/.../image.jpg" }
+     ]
+   }
+   ```
+2. **AGY → GrokBot Relay:** AGY emails the manifest to GrokBot (`avinashpeyyety-5vzwxa@mail.grokbot.com`) requesting authenticated Edge downloads on Mac.
+3. **GrokBot Edge Download & Handoff:** GrokBot fetches each raw native `1728 × 1152` JPEG via the user's signed-in Edge session, writes them into `drop_dir` (or `~/Downloads/pixelloid-raw/`), and replies confirming `N/N` files landed.
+4. **AGY Ingest, QA & Ship:** AGY verifies `width >= 1536` on every file, installs directly into `episodes/<ep>/stills/` (compositing `teak-lotus-frame.png` if needed), refreshes `poster.jpg` & 16:9 thumbs, runs `install_review.py`, syncs Nomad (`--exclude='*.html'` + `offline_audit.py`), and pushes to GitHub `origin/main`.
+5. **Fallback (if Edge relay is unavailable):** AGY outputs a 1-shot authenticated `fetch()` DevTools console snippet for the user to paste once on `grok.com` in Edge, saving all native JPEGs to `~/Downloads/` in ~10 seconds.

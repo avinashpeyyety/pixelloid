@@ -58,12 +58,11 @@ Every shipped episode passes:
 
 ---
 
-## 3. Current Episode Status (2026-12-20)
-- **Pipeline 1 v2 Upgrade Committed Locally:** `pixelloid` `main` commit `a7338f2` (synced to `~/Nomad/apps/pixelloid/`, held locally until remaining 6 plates finish before pushing to GitHub).
-- **Re-Rendered at Canonical `1728 × 1152` (`12 / 18` done):**
-  - *Mahabharata Ep 25 (`25-northern-sun`):* **8 / 9 done** (`winter`, `return`, `question`, `names`, `blessing`, `farewell`, `counsel`, `ganga`); **1 remaining:** `plate-ascent.jpg`.
-  - *Markandeya Ep 02 (`02-madhu-kaitabha`):* **4 / 9 done** (`ocean` + exported `_locks/vishnu02-master.jpg`, `asuras`, `prayer`, `hymn`); **5 remaining:** `plate-lotus.jpg`, `plate-light.jpg`, `plate-contest.jpg`, `plate-boon.jpg`, `plate-dawn.jpg`.
-- **Blocker for final 6 plates:** Standalone `GEMINI_API_KEY` returned `HTTP 402 Payment Required` on 2K; built-in Nano Banana hit its 5-hour capacity window after 12 plates. Ready to complete the final 6 plates and push `pixelloid` once quota resets or `GEMINI_API_KEY` credits are topped up.
+## 3. Current Episode Status (2026-12-20 — v2.2 Complete)
+- **Pipeline 1 v2.2 SuperGrok Oil-Realism (`supergrok_oil_2k`) Complete:**
+  - *Mahabharata Ep 25 (`25-northern-sun`):* **9 / 9 native `1728 × 1152` SuperGrok raw JPEGs** (`winter`, `return`, `question`, `names`, `blessing`, `farewell`, `counsel`, `ascent`, `ganga`) + refreshed `poster.jpg` & 16:9 thumbs — `install_review.py` **PASS**.
+  - *Markandeya Ep 02 (`02-madhu-kaitabha`):* **9 / 9 native `1728 × 1152` SuperGrok raw JPEGs** (`ocean`, `lotus`, `asuras`, `prayer`, `hymn`, `light`, `contest`, `boon` with carved teakwood lotus frame, `dawn`) + pure-oil `_locks/vishnu02-master.jpg` (replaced old Nano Banana lock) + refreshed `poster.jpg` & 16:9 thumbs — `install_review.py` **PASS**.
+  - Zero extra xAI API credits used (100% consumer SuperGrok session + raw `assets.grok.com` native JPEGs).
 
 
 ---
@@ -77,3 +76,15 @@ Every shipped episode passes:
 4. **2-Stage Hybrid Routing (`stage_mode` in `dual-manifest.json`):**
    - `supergrok_direct` (1–4 figures): Render directly on **SuperGrok (`grok.com/imagine`)** using consumer SuperGrok credits (zero extra `XAI_API_KEY` API spend) + `_locks/` references, ingest via `import_consumer_stills.py`.
    - `hybrid_i2i` (5+ figures, e.g. `plate-ascent.jpg` with all 5 Pandavas + Krishna + Bhishma): Use Nano Banana strictly as **Stage-1 composition/count lock**, then paint the final native `1728×1152` oil plate in **SuperGrok image-to-image** (and composite `teak-lotus-frame.png` if needed) so both cast accuracy AND museum-plate aura are 100% preserved.
+
+---
+
+## 8. v2.2 Hard Gates — Native Source Resolution & Pure-Oil Lock Hygiene
+
+1. **Mandatory Source-Resolution Gate (`MIN_SOURCE_WIDTH >= 1536`, Raw Asset Download Only):**
+   - **Never** ingest browser viewport screenshots (which cap at `1024 × 682` and blur when upscaled 1.7× to `1728 × 1152`).
+   - Always download the raw native `assets.grok.com/.../image.jpg` bytes (`1728 × 1152`, ~780 KB – 1.1 MB) from the authenticated SuperGrok session and install directly with zero unnecessary re-compression.
+   - Any candidate source image with `width < 1536` must be rejected prior to install.
+2. **Pure-Oil `_locks/` Hygiene (Zero Nano Banana Comic-Ink Contamination):**
+   - **Never** seed a SuperGrok `_locks/` style or scene master (such as `vishnu02-master.jpg`) from a Nano Banana 1K plate — SuperGrok faithfully reproduces any black comic ink outlines present in the reference image.
+   - Always anchor the opening master plate on a verified pure-SuperGrok oil plate (e.g., Ep 05 `plate-answers.jpg`), then promote that clean native `1728 × 1152` SuperGrok render into `_locks/` for downstream continuity beats.

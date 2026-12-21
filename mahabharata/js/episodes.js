@@ -303,4 +303,16 @@ export const EPISODES = [
       "As the winter sun turns north, Bhishma sings the thousand names of Vishnu before Krishna and the Pandavas — and departs in golden light as the Ganga weeps for her son.",
     play: "play.html?ep=25",
   },
+  {
+    id: "26",
+    slug: "horse-sacrifice",
+    title: "The Horse Sacrifice",
+    sanskrit: "अश्वमेधः",
+    chapter: "Ashvamedhika Parva · Yudhishthira's Ashvamedha & the golden mongoose",
+    duration: "~105s",
+    status: "live",
+    blurb:
+      "Counseled by Vyasa and Krishna, Yudhishthira releases the white Ashvamedha stallion with Arjuna as its peaceful guard — until a tiny half-golden mongoose reveals the true measure of charity.",
+    play: "play.html?ep=26",
+  },
 ];

@@ -1,0 +1,118 @@
+{
+  "episode_title": "Mahabharata Ep 26 — The Horse Sacrifice",
+  "mode": "supergrok_oil_2k",
+  "max_retries": 2,
+  "stills_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/26-horse-sacrifice/stills",
+  "poster_source": "plate-horse.jpg",
+  "locks": {
+    "oil_style_master": {
+      "label": "PURE SUPERGROK OIL & TEAK LOTUS FRAME MASTER (luminous classical Indian Raja Ravi Varma oil-painted chiaroscuro realism, volumetric golden-hour rim lighting, zero black comic ink outlines, carved warm brown teakwood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/26-horse-sacrifice/stills/_locks/oil-style-master.jpg"
+    },
+    "krishna": {
+      "label": "KRISHNA CHARACTER LOCK (pale silvery dusty-blue skin, long loose dark curls, slim gold band with single peacock feather, white U-tilak, jasmine-rose flower garland, saffron-yellow pitambar dhoti, crimson sash, strictly 2 arms, on foot, no flute)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/26-horse-sacrifice/stills/_locks/krishna.jpg"
+    },
+    "pandavas": {
+      "label": "FIVE PANDAVAS GROUP LOCK (exact 5 brothers: Nakula, Bhima, Yudhishthira, Arjuna, Sahadeva — strictly 2 arms each)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/26-horse-sacrifice/stills/_locks/pandavas24.jpg"
+    },
+    "yudhishthira": {
+      "label": "YUDHISHTHIRA CHARACTER LOCK (calm noble face, modest mustache, simple gold diadem, cream-white royal dhoti and angavastram, gold sash, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/26-horse-sacrifice/stills/_locks/yudhishthira.jpg"
+    },
+    "arjuna": {
+      "label": "ARJUNA CHARACTER LOCK (noble warrior prince, tall gold crown, mustache, engraved gold-and-crimson royal armor, twin quivers, Gandiva bow, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/26-horse-sacrifice/stills/_locks/arjuna.jpg"
+    },
+    "field_master": {
+      "label": "FRAME MASTER (carved warm brown wood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/26-horse-sacrifice/stills/_locks/field-master.jpg"
+    }
+  },
+  "style_prefix": "Luminous classical Indian Raja Ravi Varma museum oil painting in 3:2 landscape (1728x1152), rich volumetric golden-hour chiaroscuro lighting, soft atmospheric depth, lifelike noble anatomy, ZERO black comic ink outlines, ZERO digital/CGI gloss. Integrated edge-to-edge carved warm brown teakwood-and-lotus cartouche border with lotus medallions at corners and top/bottom center (ZERO white or orange sidebars). Family-friendly: ZERO blood, ZERO gore, ZERO text/letters/watermarks. Every person has strictly TWO arms and TWO hands.",
+  "qa_rules": "1) Native 1728x1152 SuperGrok oil painting (MIN_SOURCE_WIDTH >= 1536), zero comic outlines. 2) Edge-to-edge carved warm brown teakwood lotus border. 3) Exact figure count and cast fidelity. 4) Strictly 2 arms per human. 5) Zero blood, gore, or text.",
+  "plates": [
+    {
+      "file": "plate-grief.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Yudhishthira"],
+      "expected_people_count": 1,
+      "forbid": ["Krishna", "Vyasa", "soldiers", "crowd", "blood", "text"],
+      "scene": "Quiet solemn interior of the grand carved sandstone and marble palace hall of Hastinapura at late afternoon, sunlit dust motes slanting through tall arched colonnades with distant saffron victory banners fluttering outside. Seated alone on a modest carved sandalwood throne, King Yudhishthira (calm noble face, modest mustache, simple gold diadem, cream-white royal dhoti and angavastram, gold sash, strictly 2 arms) rests his chin thoughtfully on his hand, eyes downcast in quiet royal sorrow over the cost of war. Only Yudhishthira is present.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-counsel.jpg",
+      "refs": ["krishna", "yudhishthira", "oil_style_master"],
+      "cast": ["Yudhishthira", "Sage Vyasa", "Krishna"],
+      "expected_people_count": 3,
+      "forbid": ["soldiers", "crowd", "women", "flute", "text"],
+      "scene": "Warm golden-lit marble pavilion in Hastinapura palace overlooking a lotus courtyard. Seated calmly on the left is King Yudhishthira (simple gold diadem, cream-white royal dhoti) listening reverently with palms folded. Beside him in the center sits venerable Sage Vyasa (dignified elderly rishi with long matted dark-silver hair, flowing beard, rudraksha beads, ochre shawl) raising one hand in wise counsel. On the right stands Lord Krishna (pale silvery dusty-blue skin, single peacock feather in slim gold band, jasmine-rose garland, saffron-yellow pitambar dhoti, crimson sash, strictly 2 arms, no flute) smiling gently in agreement. Strictly three men total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-himalaya.jpg",
+      "refs": ["pandavas", "oil_style_master"],
+      "cast": ["Five Pandavas"],
+      "expected_people_count": 5,
+      "forbid": ["Krishna", "soldiers", "villagers", "text"],
+      "scene": "Majestic crisp morning vista high in the snow-lit Himalaya among tall deodar pines and sparkling glacial peaks glowing in rose-gold dawn light. In a rocky mountain clearing beside an ancient mossy stone vault, the Five Pandava brothers (Yudhishthira in simple gold diadem and cream cloak, Arjuna with tall gold crown and quiver, tall muscular Bhima in gold-green armor, and clean-shaven twins Nakula and Sahadeva in cream and saffron cloaks — strictly 2 arms each) uncover gleaming antique golden vessels and chests of King Marutta's forgotten treasure resting peacefully among pine needles. Exactly five brothers.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-horse.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["White Ashvamedha Stallion", "Yudhishthira", "Vedic Priests"],
+      "expected_people_count": 4,
+      "forbid": ["warfare", "weapons", "blood", "text"],
+      "scene": "Radiant auspicious spring dawn outside Hastinapura's carved sandstone gates amid marigold garlands and golden sunrise mist. Center-frame stands a magnificent, luminous snow-white Ashvamedha stallion with flowing silver-white mane, a gleaming inscribed golden leaf plate tied upon its forehead, and crimson-and-gold silk trappings, lifting one hoof as it prepares to gallop freely into the sunlit green plains. On the left, King Yudhishthira (simple gold diadem, cream-white dhoti) and two serene Vedic priests in white dhotis shower flower petals and bless the horse beside a glowing sacred fire. Heroic museum oil composition.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-arjuna.jpg",
+      "refs": ["arjuna", "oil_style_master"],
+      "cast": ["Arjuna", "White Ashvamedha Stallion", "Ruler greeting in peace"],
+      "expected_people_count": 2,
+      "forbid": ["combat", "blood", "corpses", "text"],
+      "scene": "Sun-drenched riverside forest clearing across a distant kingdom with a winding blue river and banyan trees in golden afternoon light. In the foreground, the radiant snow-white Ashvamedha stallion (golden forehead leaf, crimson silk collar) pauses calmly by the sunlit bank. Beside the horse stands heroic Arjuna (tall gold crown, noble mustache, engraved gold-and-crimson royal armor, twin quivers — strictly TWO arms only: his left hand holds the Gandiva bow resting peacefully downward by his side, and his right hand reaches forward warmly to receive a marigold garland from a dignified neighboring king). Strictly 2 men, strictly 2 arms each, peaceful reconciliation, zero combat.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-ritual.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Yudhishthira", "Draupadi", "Vedic Sages"],
+      "expected_people_count": 4,
+      "forbid": ["animal harm", "blood", "gore", "text"],
+      "scene": "Grand auspicious royal yajna pavilion in Hastinapura draped with crimson-and-gold silk canopies, mango-leaf toranas, and fragrant garlands under warm evening lamplight and starlit dusk. Around a luminous square brick sacred fire altar (havan kund) rising with gentle golden flames and sandalwood smoke sit King Yudhishthira (simple gold diadem, cream-white silk dhoti) and Queen Draupadi (graceful royal crimson-and-gold silk sari, gold diadem and jewelry) offering pure ghee and flowers into the sacred fire, flanked by two serene white-bearded Vedic sages chanting hymns. Peaceful, reverent, zero animal harm.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-charity.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Yudhishthira", "Grateful Citizens and Travelers"],
+      "expected_people_count": 6,
+      "forbid": ["weapons", "soldiers", "text"],
+      "scene": "Warm sunlit open marble courtyard of Hastinapura palace with grand carved arches wide open to the city. King Yudhishthira (simple gold diadem, cream-white royal dhoti and gold sash, gentle smile) personally hands folded golden-bordered silk cloth and woven baskets of grain to smiling villagers, elders, and a young child, while brass vessels of rice, glowing lamps, and marigold garlands line the sunlit steps. Warm festive golden-hour light, abundant compassion and joy.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-mongoose.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Half-Golden Mongoose", "Yudhishthira", "Sages"],
+      "expected_people_count": 3,
+      "forbid": ["violence", "text", "speech bubbles"],
+      "scene": "Intimate luminous close-medium tableau inside the marble yajna hall of Hastinapura strewn with marigold petals and golden grains on the polished stone floor. In the foreground center stands a small, alert, lifelike mongoose with a miraculous coat: one entire half of its body gleams pure radiant metallic gold while the other half remains natural warm earthy brown fur, its bright intelligent eyes lifted toward the king as it speaks. Looking down in hushed, humble wonder are King Yudhishthira (simple gold diadem, cream-white dhoti) and two amazed sages seated beside the fading sacred fire.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-peace.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Yudhishthira"],
+      "expected_people_count": 1,
+      "forbid": ["weapons", "warfare", "text"],
+      "scene": "Serene, luminous golden-sunset balcony of Hastinapura palace overlooking the peaceful green plains, glowing river, and lamp-lit city below under a warm amber-and-indigo evening sky. Standing quietly at the carved sandstone balustrade, King Yudhishthira (simple gold diadem, modest mustache, cream-white royal dhoti and flowing angavastram, strictly 2 arms) bows his head slightly with palms joined in namaste and a gentle, peaceful smile, bathing in the warm last rays of the sun. Only Yudhishthira is present.",
+      "stage_mode": "supergrok_direct"
+    }
+  ]
+}

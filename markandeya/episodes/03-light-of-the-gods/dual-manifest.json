@@ -1,0 +1,106 @@
+{
+  "episode_title": "Markandeya Purana Ep 03 — The Light of the Gods",
+  "mode": "supergrok_oil_2k",
+  "max_retries": 2,
+  "stills_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/03-light-of-the-gods/stills",
+  "poster_source": "plate-emergence.jpg",
+  "locks": {
+    "oil_style_master": {
+      "label": "PURE SUPERGROK OIL & TEAK LOTUS FRAME MASTER (luminous classical Indian Raja Ravi Varma oil-painted chiaroscuro realism, volumetric divine golden lighting, zero black comic ink outlines, carved warm brown teakwood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/03-light-of-the-gods/stills/_locks/oil-style-master.jpg"
+    },
+    "vishnu_master": {
+      "label": "PURE-OIL VISHNU LOCK (four-armed pale-blue Lord Vishnu in saffron-yellow silk pitambar dhoti, tall golden crown, kaustubha jewel, lotus garland, zero comic ink outlines)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/03-light-of-the-gods/stills/_locks/vishnu02-master.jpg"
+    },
+    "field_master": {
+      "label": "FRAME MASTER (carved warm brown wood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/03-light-of-the-gods/stills/_locks/field-master.jpg"
+    }
+  },
+  "style_prefix": "Luminous classical Indian Raja Ravi Varma museum oil painting in 3:2 landscape (1728x1152), rich volumetric divine chiaroscuro lighting, soft atmospheric mist, lifelike classical Indian mythic anatomy, ZERO black comic ink outlines, ZERO neon CGI gloss. Integrated edge-to-edge carved warm brown teakwood-and-lotus cartouche border with lotus medallions at corners and top/bottom center (ZERO white or orange sidebars). Devotional, mythic, family-friendly: ZERO blood, ZERO gore, ZERO skulls, ZERO text/letters/watermarks.",
+  "qa_rules": "1) Native 1728x1152 SuperGrok oil painting (MIN_SOURCE_WIDTH >= 1536), zero comic outlines. 2) Edge-to-edge carved warm brown teakwood lotus border. 3) First embodied appearance of ten-armed Devi (Durga) in Ep 03 from plate-emergence onward — serene, radiant, crimson-and-gold silk, tall golden crown. 4) Zero blood, zero gore, zero skulls, zero text.",
+  "plates": [
+    {
+      "file": "plate-exile.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Indra and Exiled Devas", "Distant Mahishasura in Heaven"],
+      "expected_people_count": 4,
+      "forbid": ["blood", "gore", "skulls", "text", "Sage Medhas"],
+      "scene": "Sweeping twilight oil landscape of misty earth hills beneath distant golden cloud-palaces of Amaravati now shadowed by dark storm clouds and crimson banners of Mahishasura above. Walking quietly along a winding forested mountain path below are exiled King of Heaven Indra (golden crown, pale gold dhoti, solemn expression) and three luminous devas looking back sorrowfully toward the darkened celestial spires in the sky. Somber, noble mythic chiaroscuro.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-council.jpg",
+      "refs": ["vishnu_master", "oil_style_master"],
+      "cast": ["Lord Brahma", "Lord Vishnu", "Lord Shiva", "Indra"],
+      "expected_people_count": 4,
+      "forbid": ["blood", "gore", "skulls", "text"],
+      "scene": "Sacred snow-crowned Himalayan summit bathed in serene celestial twilight and gentle golden starlight. Seated in calm majesty on the right are four-armed pale-blue Lord Vishnu (tall gold crown, saffron pitambar dhoti, lotus garland) and serene ash-besmeared Lord Shiva (crescent moon in matted hair, tiger-skin drape, calm compassionate gaze, golden trident resting beside him). Approaching humbly from the left with palms joined in prayer are four-faced Lord Brahma in white-and-saffron robes and crowned Indra reporting heaven's sorrow. Strictly four divine figures.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-radiance.jpg",
+      "refs": ["vishnu_master", "oil_style_master"],
+      "cast": ["Lord Vishnu", "Lord Shiva", "Lord Brahma", "Devas"],
+      "expected_people_count": 4,
+      "forbid": ["humanoid goddess yet", "blood", "gore", "skulls", "text"],
+      "scene": "Awe-inspiring cosmic summit scene filled with swirling luminous celestial light. From the brows and hearts of Lord Vishnu, Lord Shiva, Lord Brahma, and the assembled devas pour blazing, painterly rivers of warm molten gold, pure silver-white, and radiant crimson-vermillion light that spiral upward and converge in the center of the sky into a colossal, blinding mountain of pure golden fire illuminating the snow peaks and clouds below. Pure classical oil brushwork, NOT neon CGI, no humanoid goddess formed yet.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-emergence.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga)"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "skulls", "demons", "text"],
+      "scene": "Iconic, museum-grade Raja Ravi Varma devotional oil painting of the first emergence of the Goddess Devi (Durga) stepping gracefully out of the blazing golden mountain of celestial light amidst sunlit clouds and swirling golden petals. Serene, compassionate, and fearless, she is a luminous golden-complexioned ten-armed Goddess wearing a tall jeweled golden crown, flowing dark hair, a rich crimson-and-gold Banarasi silk sari, and a hibiscus-and-jasmine garland, her ten graceful arms raised in poised divine grace bathed in a vast warm golden solar halo. Only the Devi is present.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-trident.jpg",
+      "refs": ["vishnu_master", "oil_style_master"],
+      "cast": ["Devi (Durga)", "Lord Shiva", "Lord Vishnu"],
+      "expected_people_count": 3,
+      "forbid": ["blood", "gore", "skulls", "text"],
+      "scene": "Radiant celestial cloud-sanctuary bathed in warm golden-amber divine light. In the center stands the luminous crimson-clad ten-armed Devi (Durga) in tall golden crown, serenely receiving sacred emblems. From the left, Lord Shiva (crescent moon in matted hair, rudraksha beads) draws forth a gleaming silver-gold trident (trishula) of pure light and places it in her right hand; from the right, four-armed pale-blue Lord Vishnu (gold crown, saffron pitambar) presents a softly spinning golden Sudarshana discus into her raised hand. Strictly three divine figures.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-gifts.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Devi (Durga)", "Devas (Varuna, Agni, Vayu, Indra, Brahma)"],
+      "expected_people_count": 6,
+      "forbid": ["blood", "gore", "skulls", "text"],
+      "scene": "Luminous celestial assembly upon golden-rimmed clouds as the devas honor the ten-armed crimson-and-gold Devi (Durga) in the center. Around her in graceful reverence, Varuna offers a pearlescent white conch, Agni presents a glowing golden spear of flame, Vayu brings a curved golden bow and feathered quiver, crowned Indra offers a shining golden vajra thunderbolt, and white-robed Brahma presents a rudraksha rosary and sacred water vessel (kamandalu). Warm classical chiaroscuro oil light, devotional splendor.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-lion.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Devi (Durga)", "Himavan", "Golden-Maned Himalayan Lion"],
+      "expected_people_count": 2,
+      "forbid": ["blood", "gore", "skulls", "text"],
+      "scene": "Sunlit snowy Himalayan peak glowing with warm golden morning light and drifting mountain mist. On the left, dignified white-bearded Himavan, king of the snowy mountains (clad in royal white-and-gold Himalayan robes and jeweled crown), steps forward presenting a magnificent, noble golden-maned Himalayan lion. In the center, the great lion bows his massive crowned-mane head in gentle devotion before the luminous crimson-clad ten-armed Devi (Durga), who rests one graceful hand affectionately upon the lion's golden mane.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-roar.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Devi (Durga) seated on Golden Lion"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "skulls", "demons", "text"],
+      "scene": "Heroic low-angle classical oil painting of the radiant ten-armed Devi (Durga) in crimson-and-gold silk and tall jeweled crown seated majestically upon her noble golden-maned lion atop sunlit golden clouds above misty Himalayan peaks and distant ocean. Raising her gleaming golden trident, spinning discus, bow, conch, and lotus aloft, the Devi smiles with fearless, resonant triumph as golden ripples of divine light radiate outward across the dawn sky. Only the Devi and her lion.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-march.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Mahishasura and Asura Generals", "Distant Radiant Dawn over Heaven"],
+      "expected_people_count": 4,
+      "forbid": ["blood", "gore", "skulls", "combat", "text"],
+      "scene": "Dramatic wide mythic oil painting looking across a grand stone fortress rampart below the clouds at daybreak. In the foreground, towering crowned Mahishasura (ornate bronze-and-gold armor, crimson cloak, sculpted buffalo-horn royal crest on his crown, strictly 2 arms) and three armored asura generals pause in sudden awe and wonder, gazing upward toward the eastern sky where a breathtaking golden dawn breaks over the Himalayan peaks, with a tiny radiant silhouette of the Devi upon her lion shining like a rising sun in the far distance. Zero combat, zero gore.",
+      "stage_mode": "supergrok_direct"
+    }
+  ]
+}

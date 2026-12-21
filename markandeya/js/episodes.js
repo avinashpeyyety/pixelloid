@@ -38,10 +38,11 @@ export const EPISODES = [
     title: "The Light of the Gods",
     sanskrit: "देवीप्रादुर्भावः",
     chapter: "Devī Māhātmyam · Chapter 2",
-    duration: "",
-    status: "planned",
+    duration: "~108s",
+    status: "live",
     blurb:
       "Mahishasura drives the gods from heaven. Their anger becomes light, the light becomes the Devi, and every god gives her a gift — Himavan gives the lion.",
+    play: "play.html?ep=03",
   },
   {
     id: "04",

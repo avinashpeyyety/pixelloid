@@ -30,6 +30,7 @@ const EP_LOADERS = {
   "24": () => import("../episodes/24-rajadharma/script.js"),
   "25": () => import("../episodes/25-northern-sun/script.js"),
   "26": () => import("../episodes/26-horse-sacrifice/script.js"),
+  "27": () => import("../episodes/27-forest-departure/script.js"),
 };
 
 const _epParam = String(new URLSearchParams(location.search).get("ep") || "01").replace(/\D/g, "") || "01";

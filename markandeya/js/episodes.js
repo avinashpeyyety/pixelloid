@@ -50,10 +50,11 @@ export const EPISODES = [
     title: "Mahisha's Generals",
     sanskrit: "महिषासुरसैन्यवधः",
     chapter: "Devī Māhātmyam · Chapters 2–3",
-    duration: "",
-    status: "planned",
+    duration: "~115s",
+    status: "live",
     blurb:
       "Chikshura, Chamara and the asura armies march on the Devi. Her lion roars, and her breath becomes an army of helpers.",
+    play: "play.html?ep=04",
   },
   {
     id: "05",

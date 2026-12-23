@@ -315,4 +315,16 @@ export const EPISODES = [
       "Counseled by Vyasa and Krishna, Yudhishthira releases the white Ashvamedha stallion with Arjuna as its peaceful guard — until a tiny half-golden mongoose reveals the true measure of charity.",
     play: "play.html?ep=26",
   },
+  {
+    id: "27",
+    slug: "forest-departure",
+    title: "The Forest Departure",
+    sanskrit: "आश्रमवासिकपर्व",
+    chapter: "Ashramavasika Parva · the forest ashram & one luminous night by the Ganga",
+    duration: "~115s",
+    status: "live",
+    blurb:
+      "After fifteen peaceful years, Dhritarashtra, Gandhari, Kunti, and Vidura retire to the forest. By the moonlit Ganga, Vyasa grants one radiant night of reconciliation and peace.",
+    play: "play.html?ep=27",
+  },
 ];

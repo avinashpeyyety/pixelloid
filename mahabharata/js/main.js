@@ -476,6 +476,18 @@ const RAGA_PRESETS = {
     duckLevel: 0.14,
     tanpuraMs: 1300,
   },
+  bhairavi: {
+    // Bhairavi (Bhairavi thaat) — tender, timeless devotional raga of reverence, farewell, and peace:
+    // S r g m P d n S' (all komal Re/Ga/Dha/Ni). Sparse bansuri over tanpura, no tabla.
+    Sa: 130.81, // C3
+    fluteSa: 261.63,
+    degrees: ["S", "r", "g", "m", "P", "d", "n"],
+    tabla: "none",
+    voice: "bansuri",
+    bedLevel: 0.44,
+    duckLevel: 0.15,
+    tanpuraMs: 1250,
+  },
   default: {
     // eps 01–08 — keep close to old FluteTablaBed so they don't jump
     Sa: 293.66,

@@ -1,0 +1,118 @@
+{
+  "episode_title": "Mahabharata Ep 27 — The Forest Departure",
+  "mode": "supergrok_oil_2k",
+  "max_retries": 2,
+  "stills_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/27-forest-departure/stills",
+  "poster_source": "plate-walk.jpg",
+  "locks": {
+    "oil_style_master": {
+      "label": "PURE SUPERGROK OIL & TEAK LOTUS FRAME MASTER (luminous classical Indian Raja Ravi Varma oil-painted chiaroscuro realism, volumetric golden-hour rim lighting, zero black comic ink outlines, carved warm brown teakwood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/27-forest-departure/stills/_locks/oil-style-master.jpg"
+    },
+    "yudhishthira": {
+      "label": "YUDHISHTHIRA CHARACTER LOCK (calm noble face, modest mustache, simple gold diadem, cream-white royal dhoti and angavastram, gold sash, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/27-forest-departure/stills/_locks/yudhishthira.jpg"
+    },
+    "pandavas": {
+      "label": "FIVE PANDAVAS GROUP LOCK (exact 5 brothers: Nakula, Bhima, Yudhishthira, Arjuna, Sahadeva — strictly 2 arms each)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/27-forest-departure/stills/_locks/pandavas24.jpg"
+    },
+    "gandhari": {
+      "label": "GANDHARI CHARACTER LOCK (dignified elderly queen with silver-gray hair, cream-white blindfold cloth tied neatly over her eyes, plain cream-white and muted maroon silk sari, serene compassionate expression, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/27-forest-departure/stills/_locks/gandhari.jpg"
+    },
+    "kunti": {
+      "label": "KUNTI CHARACTER LOCK (graceful silver-haired royal mother, warm compassionate face, small red bindi, simple cream-white sari with muted ochre-gold border draped over her head and shoulders, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/27-forest-departure/stills/_locks/kunti.jpg"
+    },
+    "field_master": {
+      "label": "FRAME MASTER (carved warm brown wood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/27-forest-departure/stills/_locks/field-master.jpg"
+    }
+  },
+  "style_prefix": "Luminous classical Indian Raja Ravi Varma museum oil painting in 3:2 landscape (1728x1152), rich volumetric golden-hour chiaroscuro lighting, soft atmospheric depth, lifelike noble anatomy, ZERO black comic ink outlines, ZERO digital/CGI gloss. Integrated edge-to-edge carved warm brown teakwood-and-lotus cartouche border with lotus medallions at corners and top/bottom center (ZERO white or orange sidebars). Family-friendly, serene, devotional: ZERO blood, ZERO gore, ZERO text/letters/watermarks. Every person has strictly TWO arms and TWO hands.",
+  "qa_rules": "1) Native 1728x1152 SuperGrok oil painting (MIN_SOURCE_WIDTH >= 1536), zero comic outlines. 2) Edge-to-edge carved warm brown teakwood lotus border. 3) Exact figure count and cast fidelity (Gandhari always blindfolded, Dhritarashtra aged and blind with white beard and closed eyes, strictly 2 arms per person). 4) Zero blood, gore, or text.",
+  "plates": [
+    {
+      "file": "plate-fifteen.jpg",
+      "refs": ["yudhishthira", "gandhari", "oil_style_master"],
+      "cast": ["Yudhishthira", "Aged Dhritarashtra", "Blindfolded Gandhari"],
+      "expected_people_count": 3,
+      "forbid": ["Krishna", "soldiers", "weapons", "blood", "text"],
+      "scene": "Warm sunlit marble and carved sandstone royal hall of Hastinapura palace with tall arched colonnades, blooming marigold garlands, and soft golden afternoon light. Seated calmly on cushioned sandalwood chairs on the left are aged blind King Dhritarashtra (dignified elderly king with long white hair and white beard, eyes gently closed, simple cream-white silk robes and gold shawl) and Queen Gandhari beside him (silver-gray hair, cream-white blindfold tied neatly over her eyes, plain cream-and-maroon sari). Bowing reverently before them on the right with palms joined in namaste is King Yudhishthira (calm noble face, modest mustache, simple gold diadem, cream-white royal dhoti and gold sash, strictly 2 arms) seeking their blessing. Strictly three people total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-asking.jpg",
+      "refs": ["yudhishthira", "gandhari", "oil_style_master"],
+      "cast": ["Aged Dhritarashtra", "Blindfolded Gandhari", "Yudhishthira"],
+      "expected_people_count": 3,
+      "forbid": ["Krishna", "soldiers", "weapons", "crowd", "blood", "text"],
+      "scene": "Quiet golden-sunset courtyard pavilion of Hastinapura palace overlooking distant river mist and swaying palace trees. Aged blind King Dhritarashtra (white hair and flowing white beard, eyes gently closed, cream-white silk robes) stands leaning slightly toward his blindfolded wife Gandhari (white blindfold, cream-and-maroon sari) and folds his hands softly in serene entreaty as he asks leave to retire to the forest. Facing him on the right, King Yudhishthira (simple gold diadem, cream-white royal dhoti, gentle sorrowful reverence) listens with bowed head and folded hands. Strictly three people total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-kunti.jpg",
+      "refs": ["kunti", "gandhari", "yudhishthira", "oil_style_master"],
+      "cast": ["Mother Kunti", "Blindfolded Gandhari", "Yudhishthira", "Arjuna"],
+      "expected_people_count": 4,
+      "forbid": ["Krishna", "soldiers", "weapons", "blood", "text"],
+      "scene": "Softly lit marble corridor of Hastinapura palace at early dawn with warm oil lamps glowing beside carved sandstone pillars. In the center-left, Mother Kunti (graceful silver-haired royal mother in a simple cream-white sari with muted ochre border, calm resolute smile) steps forward and places a tender, steady hand on the arm of blindfolded Queen Gandhari (white blindfold, cream-and-maroon sari). On the right, King Yudhishthira (simple gold diadem, cream-white dhoti) and Arjuna (modest gold crown, noble mustache, royal cream-and-crimson shawl, unarmed) look on in hushed, loving surprise. Strictly four people total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-walk.jpg",
+      "refs": ["pandavas", "gandhari", "kunti", "oil_style_master"],
+      "cast": ["Dhritarashtra", "Gandhari", "Kunti", "Vidura", "Five Pandavas"],
+      "expected_people_count": 9,
+      "forbid": ["weapons", "chariots", "warfare", "blood", "text"],
+      "scene": "Wide sweeping golden-dawn vista outside the grand carved sandstone gates of Hastinapura opening onto a misty tree-lined forest road. Walking peacefully away down the sunlit road in simple ochre and bark-colored ascetic robes are four elders: aged white-bearded blind Dhritarashtra leaning on a wooden staff, blindfolded Gandhari guided gently by Mother Kunti, and serene elderly sage-minister Vidura beside them. Near the palace gateway on the left, the Five Pandava brothers (Yudhishthira, Bhima, Arjuna, Nakula, and Sahadeva in simple royal dhotis, unarmed) bow deeply with folded hands and glistening eyes of love. Serene, deeply moving classical oil composition.",
+      "stage_mode": "hybrid_i2i"
+    },
+    {
+      "file": "plate-ashram.jpg",
+      "refs": ["gandhari", "kunti", "oil_style_master"],
+      "cast": ["Dhritarashtra", "Gandhari", "Kunti", "Vidura"],
+      "expected_people_count": 4,
+      "forbid": ["palace", "crowns", "weapons", "soldiers", "blood", "text"],
+      "scene": "Tranquil sunlit Himalayan forest hermitage beside the clear, gently flowing northern Ganga beneath towering sal and deodar trees bathed in warm morning mist and shafts of golden sunlight. Outside a neat thatched bamboo-and-clay forest cottage surrounded by wildflowers and a small smoking sacred fire altar sit four peaceful elders in simple ochre and bark robes (no crowns or jewels): aged white-bearded Dhritarashtra in quiet prayer, blindfolded Gandhari and Mother Kunti tending brass water pots and flowers, and wise Vidura seated calmly beneath a banyan tree. Strictly four people total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-visit.jpg",
+      "refs": ["pandavas", "kunti", "gandhari", "oil_style_master"],
+      "cast": ["Five Pandavas", "Dhritarashtra", "Gandhari", "Kunti"],
+      "expected_people_count": 8,
+      "forbid": ["crowns", "armor", "weapons", "chariots", "blood", "text"],
+      "scene": "Warm sunlit forest clearing outside the thatched Ganga hermitage shaded by tall sal trees and dappled golden leaves. Arriving barefoot on foot in simple unadorned cream-white garments without royal crowns or weapons, the Five Pandava brothers (Yudhishthira leading with folded hands, followed by Bhima, Arjuna, Nakula, and Sahadeva) bow joyfully in tender reunion before aged Dhritarashtra, blindfolded Gandhari, and smiling Mother Kunti in ochre forest robes welcoming them with outstretched blessings. Warm, luminous devotional chiaroscuro.",
+      "stage_mode": "hybrid_i2i"
+    },
+    {
+      "file": "plate-vidura.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Yudhishthira", "Vidura"],
+      "expected_people_count": 2,
+      "forbid": ["soldiers", "crowd", "weapons", "blood", "neon CGI", "text"],
+      "scene": "Intimate, sacred sunlit forest grove deep among ancient banyan roots and drifting golden sunbeams. Seated peacefully against a gnarled tree trunk on the left is aged Vidura (thin, serene ascetic in simple ochre wrap, white hair and calm radiant eyes) in deep stillness. Standing reverently before him on the right is Yudhishthira (simple cream-white cloth, modest mustache, no crown, palms gently folded). As their eyes meet, a soft, painterly, ethereal stream of warm golden-amber oil light flows gracefully from Vidura's serene gaze into Yudhishthira's heart. Strictly two men total, classical Raja Ravi Varma brushwork.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-ganga.jpg",
+      "refs": ["yudhishthira", "kunti", "gandhari", "oil_style_master"],
+      "cast": ["Sage Vyasa", "Yudhishthira", "Kunti", "Gandhari", "Radiant Spirits of Fallen Heroes"],
+      "expected_people_count": 7,
+      "forbid": ["gore", "blood", "skeletons", "ghostly horror", "weapons raised in anger", "text"],
+      "scene": "Breathtaking moonlit night along the wide silver-glowing banks of the sacred Ganga beneath a starry indigo Himalayan sky. On the foreground sandy bank stands venerable Sage Vyasa (long silver-dark matted hair, flowing beard, ochre shawl) raising one hand in gentle benediction beside Yudhishthira, Kunti, and blindfolded Gandhari gazing in awestruck peace. Rising gracefully from the shimmering silver mist above the glowing river waters are translucent, luminous golden-white celestial visions of noble fallen heroes (Bhishma, Drona, Karna, Abhimanyu) reconciled, whole, and smiling serenely in radiant heavenly garments. Pure devotional oil realism, deeply peaceful.",
+      "stage_mode": "hybrid_i2i"
+    },
+    {
+      "file": "plate-dawn.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Yudhishthira"],
+      "expected_people_count": 1,
+      "forbid": ["weapons", "warfare", "crowd", "blood", "text"],
+      "scene": "Serene, luminous rose-gold dawn along the quiet wooded banks of the northern Ganga as soft morning mist drifts over the gleaming river waters and distant Himalayan foothills. Standing alone on the grassy riverbank in simple cream-white royal dhoti and flowing angavastram (modest mustache, calm unburdened face, strictly 2 arms), Yudhishthira gazes back once with palms joined in peaceful namaste as the last golden-silver shimmer of night dissolves into clear sunrise light, before turning calmly homeward. Only Yudhishthira is present.",
+      "stage_mode": "supergrok_direct"
+    }
+  ]
+}

@@ -327,4 +327,16 @@ export const EPISODES = [
       "After fifteen peaceful years, Dhritarashtra, Gandhari, Kunti, and Vidura retire to the forest. By the moonlit Ganga, Vyasa grants one radiant night of reconciliation and peace.",
     play: "play.html?ep=27",
   },
+  {
+    id: "28",
+    slug: "sacred-flame",
+    title: "The Sacred Flame",
+    sanskrit: "नारदागमनपर्व",
+    chapter: "Ashramavasika Parva · Narada's tidings & the elders' serene ascent",
+    duration: "~120s",
+    status: "live",
+    blurb:
+      "Two years later, Sage Narada brings calm tidings from the Himalayan woods: Dhritarashtra, Gandhari, and Kunti entered golden yogic peace, Sanjaya ascended the snows, and the Pandavas offer quiet prayers by the Ganga.",
+    play: "play.html?ep=28",
+  },
 ];

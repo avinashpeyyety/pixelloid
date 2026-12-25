@@ -1,0 +1,102 @@
+{
+  "episode_title": "Markandeya Purana Ep 05 — Mahishasuramardini",
+  "mode": "supergrok_oil_2k",
+  "max_retries": 2,
+  "stills_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/05-mahishasuramardini/stills",
+  "poster_source": "plate-still.jpg",
+  "locks": {
+    "oil_style_master": {
+      "label": "PURE SUPERGROK OIL & TEAK LOTUS FRAME MASTER (luminous classical Indian Raja Ravi Varma oil-painted chiaroscuro realism, volumetric divine golden lighting, zero black comic ink outlines, carved warm brown teakwood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/05-mahishasuramardini/stills/_locks/oil-style-master.jpg"
+    },
+    "field_master": {
+      "label": "FRAME MASTER (carved warm brown wood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/markandeya/episodes/05-mahishasuramardini/stills/_locks/field-master.jpg"
+    }
+  },
+  "style_prefix": "Luminous classical Indian Raja Ravi Varma museum oil painting in 3:2 landscape (1728x1152), rich volumetric divine chiaroscuro lighting, soft atmospheric mist, lifelike classical Indian mythic anatomy, ZERO black comic ink outlines, ZERO neon CGI gloss. Integrated edge-to-edge carved warm brown teakwood-and-lotus cartouche border with lotus medallions at corners and top/bottom center (ZERO white or orange sidebars). Devotional, mythic, family-friendly: ZERO blood, ZERO gore, ZERO wounds, ZERO skulls, ZERO text/letters/watermarks.",
+  "qa_rules": "1) Native 1728x1152 SuperGrok oil painting (MIN_SOURCE_WIDTH >= 1536), zero comic outlines. 2) Edge-to-edge carved warm brown teakwood lotus border. 3) Consistent ten-armed Devi (Durga) in crimson-and-gold Banarasi silk sari, tall jeweled golden crown, serene fearless smile, accompanied by her golden-maned Himalayan lion. 4) Zero blood, zero gore, zero wounds, zero piercing, zero skulls, zero text.",
+  "plates": [
+    {
+      "file": "plate-buffalo.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Immense Dark Buffalo-Form Mahishasura", "Ten-Armed Devi (Durga) on Golden Lion"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "wounds", "skulls", "text"],
+      "scene": "Sweeping epic classical oil painting across a windswept mountain plateau beneath towering amber-and-indigo thunderclouds. Charging powerfully from the left is Mahishasura in his colossal obsidian-black mythic buffalo form with massive curved bronze-tipped horns, kicking up swirls of sunlit dust and rolling mountain boulders. Standing poised and serene on the sunlit right atop her golden-maned Himalayan lion is the radiant ten-armed Devi (Durga) in crimson-and-gold Banarasi silk sari and tall jeweled golden crown, completely untroubled. Zero gore.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-noose.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga) on Golden Lion", "Buffalo-Form Mahishasura"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "wounds", "skulls", "neon CGI", "text"],
+      "scene": "Luminous mythic oil painting bathed in dramatic golden dawn rays. Poised gracefully atop her golden-maned Himalayan lion on the right, the serene ten-armed Devi (Durga) in crimson-and-gold silk casts a shimmering painterly golden silk-and-light noose (pasha) through the air, encircling the immense dark buffalo Mahishasura on the left in glowing golden coils of light that halt his charge. Classical oil brushwork, devotional and majestic, zero gore.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-lion.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga)", "Golden Himalayan Lion", "Mahisha in Dark Lion Form"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "wounds", "biting", "skulls", "text"],
+      "scene": "Dynamic mythic oil painting amid swirling golden mist and storm clouds on a rocky ridge. On the left, emerging from the fading silhouette of the dark buffalo, Mahishasura transforms into a fierce dark-maned shadow lion leaping forward. Bounding fearlessly from the right to meet him in mid-air with a radiant golden roar is the Devi's magnificent golden-maned Himalayan lion, while the serene ten-armed Devi (Durga) in crimson-and-gold silk stands glowing calmly behind in sunlit radiance. Pure mythic spectacle, zero blood or wounds.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-warrior.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga)", "Mahisha in Armored Warrior Form"],
+      "expected_people_count": 2,
+      "forbid": ["blood", "gore", "wounds", "skulls", "text"],
+      "scene": "Heroic classical Indian mythic oil painting on a cloud-rimmed plateau. On the left, emerging from dark swirling mist, Mahishasura takes the form of a towering dark-armored warrior (ornate bronze-and-obsidian armor, horned royal helm, raised gleaming sword and round shield, strictly 2 arms). Facing him calmly on the right, the radiant ten-armed Devi (Durga) in crimson-and-gold Banarasi silk draws her golden bow, loosing graceful painterly arcs of warm golden arrows of light that dissolve the warrior's dark storm-mist into sparkling sunbeams. Strictly two figures, zero blood or wounds.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-elephant.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga) on Golden Lion", "Mahisha in Colossal Dark Elephant Form"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "wounds", "animal harm", "skulls", "text"],
+      "scene": "Monumental low-angle classical oil painting beneath dramatic golden-rimmed clouds. On the left rises Mahishasura transformed into a colossal dark mythic war elephant with ornate bronze tusk-bands and swirling storm mist around his massive feet. Facing him fearlessly on the right atop her roaring golden-maned lion, the serene ten-armed Devi (Durga) in crimson-and-gold silk raises her brightly spinning golden Sudarshana discus, bathing the dark elephant's form in warm golden sparks of light. Zero blood, zero wounds, zero animal harm.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-mountain.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga)", "Colossal Buffalo-Form Mahishasura"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "wounds", "skulls", "text"],
+      "scene": "Grand panoramic classical oil painting across trembling Himalayan peaks under storm-split golden skies. Back in his colossal dark buffalo form on the left, Mahishasura rears up amid swirling rocky clouds, tossing great boulders skyward. Across the sunlit clearing on the right, the calm, radiant ten-armed Devi (Durga) in crimson-and-gold silk raises her golden bow and trident, turning every falling stone in mid-air into harmless clouds of shimmering sunlit golden dust. Epic devotional scale, zero gore.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-nectar.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga)"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "wounds", "skulls", "text"],
+      "scene": "Radiant close-medium Raja Ravi Varma devotional oil portrait of the serene, majestic ten-armed Devi (Durga) in rich crimson-and-gold Banarasi silk sari, ornate gold temple jewelry, and tall jeweled golden crown, framed against glowing golden dawn clouds. With a bright, fearless, compassionate smile, she raises a luminous carved golden chalice of divine nectar to her lips with one hand while her other hands hold her gleaming golden trident, spinning discus, white conch, lotus, and bow in effortless divine grace. Only the Devi in foreground.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-still.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga) — Mahishasuramardini", "Stilled Buffalo Form of Mahishasura", "Golden Himalayan Lion"],
+      "expected_people_count": 1,
+      "forbid": ["blood", "gore", "wound", "piercing", "stabbing", "skulls", "text"],
+      "scene": "Iconic, deeply devotional classical Raja Ravi Varma museum oil painting of Mahishasuramardini bathed in blazing golden sunrise light. In serene, graceful triumph, the luminous ten-armed Devi (Durga) in flowing crimson-and-gold Banarasi silk sari and tall jeweled golden crown rests one graceful bare foot lightly upon the lowered back of the dark buffalo form of Mahishasura, who bows completely still and humbled beneath her golden radiance. She holds her gleaming golden trident poised calmly downward in warm light (strictly NO wound, NO piercing, NO blood — only radiant golden sparks dissolving the dark shadow into calm sunrise mist), while her golden-maned Himalayan lion stands proudly beside her. Pure sacred iconography, zero gore.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-victory.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Ten-Armed Devi (Durga) on Golden Lion", "Indra and Celestial Gods in the Clouds"],
+      "expected_people_count": 6,
+      "forbid": ["blood", "gore", "weapons drawn in anger", "skulls", "text"],
+      "scene": "Joyful, transcendent classical devotional oil painting as dark storm clouds open completely into a clear, radiant golden-rose morning sky over peaceful green Himalayan peaks. Centered in warm sunlight atop her calm golden-maned lion stands the smiling ten-armed Devi (Durga) in crimson-and-gold silk, raising one hand in gentle abhaya blessing. Floating serenely among sunlit golden clouds above her, crowned Indra and celestial gods (strictly 2 arms each, joyful reverent faces) fold their hands in devotion and shower fragrant marigold and lotus blossoms down through the radiant morning air.",
+      "stage_mode": "hybrid_i2i"
+    }
+  ]
+}

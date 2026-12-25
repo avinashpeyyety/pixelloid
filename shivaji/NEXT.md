@@ -22,16 +22,17 @@
 - [x] **Keyframes 17/17 complete** (`stills/shot01.png`–`shot17.png`) + `contact_sheet.jpg` approved 2026-11-19.
 - [x] **Built & Published 2026-11-19** — `build_ep03.py` → `episodes/03-sindhudurg/media/ep03-sindhudurg.mp4` (200.34 s, 4808 frames, ~3:20) + `poster.jpg`; card added to `shivaji/index.html`.
 
-## Previous — Ep02 "Escape from Agra" (1666) · tick 2026-11-04
+## Previous — Ep02 "Escape from Agra" (1666) · tick 2026-11-04 · local build 2026-12-24 (awaiting Avinash approval)
 - [x] Topic chosen from Ep02 candidates (Agra chosen over Pratapgad: no combat, most kid-friendly; Coronation 1674 kept for later)
-- [x] Script draft → `episodes/02-escape-from-agra/script.md` (17 lines, 451 words, sources/legend notes) — **awaiting Avinash's script review**
+- [x] Script draft → `episodes/02-escape-from-agra/script.md` (17 lines, 451 words, sources/legend notes) — **still awaiting Avinash's script review**
 - [x] Shot list → `episodes/02-escape-from-agra/shot-list.md`; cast → `cast-sheet.json`
-- [x] Character locks: reuse Ep01 `chars/shivaji.png`, `chars/jijabai.png`; **new sheets pending** (sambhaji, aurangzeb, hiroji, madari) — prompts C-01..C-04
-- [x] SuperGrok prompt pack → `episodes/02-escape-from-agra/keyframe-prompts.md` (4 char sheets + 17 keyframes, exact save paths)
-- [ ] **Keyframes pending SuperGrok generation** (browser agent, grok.com Imagine; save to `/workspace/shivaji-ep02-keyframes/{chars/<name>.png, shotNN.png}`, refs in `/workspace/shivaji-refs/`) — only after script approval
-- [ ] **Contact sheet review pending** — build with `python3 shivaji/tools/contact_sheet.py /workspace/shivaji-ep02-keyframes` → `contact_sheet.jpg`; Avinash approves before any animation
-- [x] **Orion: OK** — probe HTTP 200 (4.25 s), full narration rendered 2026-11-04 → `episodes/02-escape-from-agra/audio/line01–17.mp3` (163.2 s total, ~2,530 chars, 24 kHz/mono/128k, no ID3). Whisper listen-back: all lines match; "Jijabai" heard as "Gigiabai/Jija Bai" (whisper bias) — Avinash to confirm pronunciation. If he edits the script, re-render only changed lines (`--only lineNN.mp3 --force`).
-- [ ] After contact-sheet approval: copy stills to `stills/`, build (adapt `episodes/01-sinhagad/build_ep01.py` → `build_ep02.py`), review, then publish (card in `shivaji/index.html`, media under `episodes/02-escape-from-agra/media/`)
+- [x] Character locks: reused Ep01 `chars/shivaji.png`, `chars/jijabai.png`; **4 new sheets generated** via SuperGrok consumer Imagine (`episodes/02-escape-from-agra/chars/{sambhaji,aurangzeb,hiroji,madari}.png`, `1792×1008`)
+- [x] SuperGrok prompt pack → `episodes/02-escape-from-agra/keyframe-prompts.md` (4 char sheets + 17 keyframes)
+- [x] **Keyframes 17/17 generated** via SuperGrok consumer Imagine (`episodes/02-escape-from-agra/stills/shot01.png`–`shot17.png`, `1792×1008`, graphite/sepia sketchbook + selective color, zero teal/gold, zero gore)
+- [x] **Contact sheet built** → `episodes/02-escape-from-agra/contact_sheet.jpg` (21 tiles: 17 shots + 4 new char sheets) — **contact-sheet approval still pending with Avinash** (note: eyeball `Sh-09` which includes a right-side portrait inset of Shivaji)
+- [x] **Orion: OK** — probe HTTP 200 (4.25 s), full narration rendered 2026-11-04 → `episodes/02-escape-from-agra/audio/line01–17.mp3` (163.2 s total, ~2,530 chars, 24 kHz/mono/128k, no ID3; locked — NOT re-rendered). Whisper listen-back: all lines match; "Jijabai" heard as "Gigiabai/Jija Bai" (whisper bias) — Avinash to confirm pronunciation. If he edits the script, re-render only changed lines (`--only lineNN.mp3 --force`).
+- [x] **Local video + captions built** (2026-12-24, `build_ep02.py` + `make_captions.py 02`) → `episodes/02-escape-from-agra/media/ep02-escape-from-agra.mp4`, `media/poster.jpg`, `media/captions.vtt` (`run_episode.py 02`: READY, 6/6 gates PASS).
+- [ ] **Publish pending Avinash's script review + contact-sheet approval** — NOT added to `shivaji/index.html` yet.
 
 ## Ep01 (shipped)
 - Published 2026-10-28 (f29a099): `episodes/01-sinhagad/media/ep01-sinhagad.mp4`, card in `shivaji/index.html`, hub card in `/index.html`.

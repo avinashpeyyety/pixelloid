@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "nomad_root": "~/Nomad",
+  "offline_audit_script": "~/Nomad/shared/offline_audit.py",
+  "segments": [
+    {
+      "id": "mahabharata",
+      "aliases": ["bharata", "mb"],
+      "display_name": "Bharata (Mahabharata)",
+      "repo": "pixelloid",
+      "rel_path": "mahabharata",
+      "template": {
+        "type": "oil_painted_2k_teak_lotus",
+        "description": "Oil-painted 1728x1152 (3:2) plates + carved teakwood lotus border + Orion narration player + WebAudio raga",
+        "resolution": "1728x1152",
+        "aspect_target": 1.5,
+        "aspect_tol": 0.08,
+        "min_width": 1536,
+        "min_height": 1024,
+        "border_style": "carved_teakwood_lotus",
+        "audio_engine": "orion_tts_plus_webaudio_raga",
+        "player": "mahabharata/play.html + js/main.js"
+      },
+      "episode_layout": {
+        "kind": "numbered_dir",
+        "dir": "episodes",
+        "dir_regex": "^(\\d{2})-(.+)$",
+        "next_prefix_fmt": "{num:02d}-<slug>",
+        "required_files": ["script.js"],
+        "media_dir": "stills",
+        "media_glob": "plate-*.jpg",
+        "min_media_count": 6,
+        "audio_dir": "audio",
+        "audio_glob": "orion-*.mp3"
+      },
+      "tools": {
+        "install_review": "tools/install_review.py",
+        "stills_review": "tools/stills_review.py",
+        "logic_review": "tools/logic_review.py",
+        "dialogue_review": "tools/dialogue_review.py",
+        "builder": "tools/run_episode.py",
+        "importer": "tools/import_consumer_stills.py",
+        "voice": "tools/render_orion_voice.py",
+        "export": "tools/export_video.py"
+      },
+      "gates": [
+        "Gate A/B: script.js + plate-bible.json / dual-manifest.json (logic_review.py, dialogue_review.py)",
+        "Gate C: 3:2 >=1536x1024 oil plates + carved teakwood lotus border + _locks/ hygiene (stills_review.py)",
+        "Gate D: Orion-only audio lock + beat/plate resolution + raga preset (install_review.py)"
+      ],
+      "nomad": {
+        "target_base": "~/Nomad/apps/pixelloid",
+        "target_subpath": "mahabharata",
+        "rsync_excludes": [".git", "__pycache__", ".pytest_cache", ".DS_Store", "*.html", "_inbox", "_backup*"]
+      }
+    },
+    {
+      "id": "markandeya",
+      "aliases": ["purana", "mk"],
+      "display_name": "Purana (Markandeya Purana)",
+      "repo": "pixelloid",
+      "rel_path": "markandeya",
+      "template": {
+        "type": "oil_painted_2k_teak_lotus",
+        "description": "Oil-painted 1728x1152 (3:2) plates + carved teakwood lotus border + Orion narration player + WebAudio raga (devotional zero-gore)",
+        "resolution": "1728x1152",
+        "aspect_target": 1.5,
+        "aspect_tol": 0.08,
+        "min_width": 1536,
+        "min_height": 1024,
+        "border_style": "carved_teakwood_lotus",
+        "audio_engine": "orion_tts_plus_webaudio_raga",
+        "player": "markandeya/play.html + js/main.js"
+      },
+      "episode_layout": {
+        "kind": "numbered_dir",
+        "dir": "episodes",
+        "dir_regex": "^(\\d{2})-(.+)$",
+        "next_prefix_fmt": "{num:02d}-<slug>",
+        "required_files": ["script.js"],
+        "media_dir": "stills",
+        "media_glob": "plate-*.jpg",
+        "min_media_count": 6,
+        "audio_dir": "audio",
+        "audio_glob": "orion-*.mp3"
+      },
+      "tools": {
+        "install_review": "tools/install_review.py",
+        "stills_review": "tools/stills_review.py",
+        "logic_review": "tools/logic_review.py",
+        "dialogue_review": "tools/dialogue_review.py",
+        "builder": "tools/run_episode.py",
+        "importer": "tools/import_consumer_stills.py",
+        "voice": "tools/render_orion_voice.py",
+        "export": "tools/export_video.py"
+      },
+      "gates": [
+        "Gate A/B: script.js + devotional zero-gore iconography + plate-bible.json / dual-manifest.json",
+        "Gate C: 3:2 >=1536x1024 oil plates + carved teakwood lotus border + pure-oil _locks/ (stills_review.py)",
+        "Gate D: Orion-only audio lock + beat/plate resolution + raga preset (install_review.py)"
+      ],
+      "nomad": {
+        "target_base": "~/Nomad/apps/pixelloid",
+        "target_subpath": "markandeya",
+        "rsync_excludes": [".git", "__pycache__", ".pytest_cache", ".DS_Store", "*.html", "_inbox", "_backup*"]
+      }
+    },
+    {
+      "id": "shivaji",
+      "aliases": ["maratha", "chhatrapati"],
+      "display_name": "Shivaji (Chhatrapati Shivaji Maharaj)",
+      "repo": "pixelloid",
+      "rel_path": "shivaji",
+      "template": {
+        "type": "sketchbook_draw_on_chronicle",
+        "description": "Sketchbook draw-on animation, monochrome ink line-art + selective color (no teal/gold), MP4 + WebVTT captions",
+        "resolution": "1280x720",
+        "aspect_target": 1.7778,
+        "aspect_tol": 0.15,
+        "min_width": 640,
+        "min_height": 360,
+        "border_style": "sketchbook_parchment_draw_on",
+        "audio_engine": "orion_tts_line_clips",
+        "player": "shivaji/index.html (HTML5 video + WebVTT captions)"
+      },
+      "episode_layout": {
+        "kind": "numbered_dir",
+        "dir": "episodes",
+        "dir_regex": "^(\\d{2})-(.+)$",
+        "next_prefix_fmt": "{num:02d}-<slug>",
+        "required_files": ["script.md"],
+        "media_dir": "stills",
+        "media_glob": "shot*.*",
+        "min_media_count": 1,
+        "audio_dir": "audio",
+        "audio_glob": "line*.mp3",
+        "built_glob": "media/ep*.mp4"
+      },
+      "tools": {
+        "validator": "tools/run_episode.py",
+        "builder": "tools/build_episode.py",
+        "captions": "tools/make_captions.py",
+        "contact_sheet": "tools/contact_sheet.py",
+        "voice": "tools/render_orion_voice.py",
+        "export": "tools/export_short.py"
+      },
+      "gates": [
+        "Script + kid-friendly zero-gore regex check (run_episode.py)",
+        "Orion TTS line01..NN.mp3 lock check (never re-synthesize)",
+        "Sketchbook monochrome + selective color keyframes + contact_sheet.jpg + MP4 + WebVTT captions"
+      ],
+      "nomad": {
+        "target_base": "~/Nomad/apps/pixelloid",
+        "target_subpath": "shivaji",
+        "rsync_excludes": [".git", "__pycache__", ".pytest_cache", ".DS_Store", "*.html"]
+      }
+    },
+    {
+      "id": "chacha",
+      "aliases": ["chacha-chaudhary", "kids"],
+      "display_name": "Chacha (Chacha Chaudhary)",
+      "repo": "pixelloid-kids",
+      "rel_path": "../pixelloid-kids/chacha-chaudhary",
+      "template": {
+        "type": "kids_comic_strip_json_player",
+        "description": "1980s Diamond Comics hand-inked 16:9 panels + overlay speech bubbles + JSON segment loader + player.js",
+        "resolution": "16:9 (>=1200x650)",
+        "aspect_target": 1.7778,
+        "aspect_tol": 0.08,
+        "min_width": 1200,
+        "min_height": 650,
+        "border_style": "full_bleed_panel_with_css_comic_frame",
+        "audio_engine": "optional_web_speech_or_sfx",
+        "player": "chacha-chaudhary/index.html + js/player.js + css/styles.css"
+      },
+      "episode_layout": {
+        "kind": "chacha_json",
+        "index_file": "segments/episodes.json",
+        "cast_locks": "cast-locks.json",
+        "dir_regex": "^ep(\\d{2})$",
+        "next_prefix_fmt": "ep{num:02d}-<slug>",
+        "media_dir": "assets",
+        "media_glob": "panel-*.jpg",
+        "min_media_count": 6
+      },
+      "tools": {
+        "validator": "tools/verify_panels.py"
+      },
+      "gates": [
+        "segments/episodes.json + segments/epNN-<slug>.json schema & panel path integrity",
+        "cast-locks.json episode registration + deterministic 16:9 (>=1200x650) check",
+        "Visual continuity gate: python3 tools/verify_panels.py <ep> (ALL PASS when GEMINI_API_KEY is set)"
+      ],
+      "nomad": {
+        "target_base": "~/Nomad/apps/pixelloid-kids",
+        "target_subpath": "chacha-chaudhary",
+        "rsync_excludes": [".git", "__pycache__", ".DS_Store"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "episode_title": "Mahabharata Ep 28 — The Sacred Flame",
+  "mode": "supergrok_oil_2k",
+  "max_retries": 2,
+  "stills_dir": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/28-sacred-flame/stills",
+  "poster_source": "plate-narada.jpg",
+  "locks": {
+    "oil_style_master": {
+      "label": "PURE SUPERGROK OIL & TEAK LOTUS FRAME MASTER (luminous classical Indian Raja Ravi Varma oil-painted chiaroscuro realism, volumetric golden-hour rim lighting, zero black comic ink outlines, carved warm brown teakwood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/28-sacred-flame/stills/_locks/oil-style-master.jpg"
+    },
+    "yudhishthira": {
+      "label": "YUDHISHTHIRA CHARACTER LOCK (calm noble face, modest mustache, simple gold diadem, cream-white royal dhoti and angavastram, gold sash, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/28-sacred-flame/stills/_locks/yudhishthira.jpg"
+    },
+    "pandavas": {
+      "label": "FIVE PANDAVAS GROUP LOCK (exact 5 brothers: Nakula, Bhima, Yudhishthira, Arjuna, Sahadeva — strictly 2 arms each)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/28-sacred-flame/stills/_locks/pandavas24.jpg"
+    },
+    "gandhari": {
+      "label": "GANDHARI CHARACTER LOCK (dignified elderly queen with silver-gray hair, cream-white blindfold cloth tied neatly over her eyes, plain cream-white and muted maroon silk sari, serene compassionate expression, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/28-sacred-flame/stills/_locks/gandhari.jpg"
+    },
+    "kunti": {
+      "label": "KUNTI CHARACTER LOCK (graceful silver-haired royal mother, warm compassionate face, small red bindi, simple cream-white sari with muted ochre-gold border draped over her head and shoulders, strictly 2 arms)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/28-sacred-flame/stills/_locks/kunti.jpg"
+    },
+    "field_master": {
+      "label": "FRAME MASTER (carved warm brown wood-and-lotus cartouche border integrated edge-to-edge)",
+      "path": "/Users/avinashpeyyety/Library/CloudStorage/OneDrive-Personal/ai-projects/pixelloid/mahabharata/episodes/28-sacred-flame/stills/_locks/field-master.jpg"
+    }
+  },
+  "style_prefix": "Luminous classical Indian Raja Ravi Varma museum oil painting in 3:2 landscape (1728x1152), rich volumetric golden-hour chiaroscuro lighting, soft atmospheric depth, lifelike noble anatomy, ZERO black comic ink outlines, ZERO digital/CGI gloss. Integrated edge-to-edge carved warm brown teakwood-and-lotus cartouche border with lotus medallions at corners and top/bottom center (ZERO white or orange sidebars). Family-friendly, serene, devotional: ZERO blood, ZERO gore, ZERO horror, ZERO text/letters/watermarks. Every person has strictly TWO arms and TWO hands.",
+  "qa_rules": "1) Native 1728x1152 SuperGrok oil painting (MIN_SOURCE_WIDTH >= 1536), zero comic outlines. 2) Edge-to-edge carved warm brown teakwood lotus border. 3) Exact figure count and cast fidelity (Gandhari always blindfolded, Dhritarashtra aged and blind with white beard and closed eyes, Narada with wooden veena and topknot, strictly 2 arms per person). 4) Zero blood, gore, horror, or text.",
+  "plates": [
+    {
+      "file": "plate-twoyears.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Yudhishthira"],
+      "expected_people_count": 1,
+      "forbid": ["weapons", "soldiers", "crowd", "blood", "text"],
+      "scene": "Serene golden-afternoon marble terrace of Hastinapura palace framed by carved sandstone arches, terracotta flower pots, and distant misty green northern forests along the horizon. Standing peacefully by the stone balustrade is King Yudhishthira (calm noble face, modest mustache, simple gold diadem, cream-white royal dhoti and flowing gold-bordered angavastram, strictly 2 arms), gazing quietly northward in loving remembrance. Only Yudhishthira is present.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-narada.jpg",
+      "refs": ["yudhishthira", "oil_style_master"],
+      "cast": ["Sage Narada", "Yudhishthira"],
+      "expected_people_count": 2,
+      "forbid": ["weapons", "crowd", "blood", "text"],
+      "scene": "Warm lamp-lit royal hall of Hastinapura at golden evening with carved sandalwood pillars and drifting incense mist. On the left stands luminous celestial Sage Narada (tall radiant ascetic in saffron-and-white silk dhoti, sacred thread, braided topknot, serene gentle smile, cradling a carved wooden veena across his chest, strictly 2 arms) bathed in a soft golden halo of evening light. On the right, King Yudhishthira (simple gold diadem, cream-white royal dhoti, modest mustache) rises with palms joined in reverent namaste. Strictly two people total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-stillness.jpg",
+      "refs": ["gandhari", "kunti", "oil_style_master"],
+      "cast": ["Aged Dhritarashtra", "Blindfolded Gandhari", "Mother Kunti"],
+      "expected_people_count": 3,
+      "forbid": ["palace", "crowns", "weapons", "blood", "text"],
+      "scene": "Peaceful golden-morning glade beside the shimmering northern Ganga under tall sunlit sal trees and wildflowers. Seated calmly on woven grass mats in simple ochre-and-cream ascetic robes are three serene elders: aged white-bearded blind Dhritarashtra with eyes gently closed in quiet meditation, blindfolded Queen Gandhari (cream-white blindfold tied neatly over her eyes, plain cream-and-maroon sari), and silver-haired Mother Kunti beside them with palms resting peacefully in her lap. Warm radiant morning stillness, strictly three people total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-sanjaya.jpg",
+      "refs": ["gandhari", "kunti", "oil_style_master"],
+      "cast": ["Aged Dhritarashtra", "Blindfolded Gandhari", "Mother Kunti", "Sanjaya"],
+      "expected_people_count": 4,
+      "forbid": ["horror", "burns", "blood", "weapons", "text"],
+      "scene": "Dramatic yet serene twilight clearing in the Himalayan forest with warm amber-gold glow rising softly among distant tall trees. Standing calmly in simple ochre robes, aged blind Dhritarashtra raises a gentle blessing hand toward faithful middle-aged Sanjaya (humble dark-ochre wrap, beard, bowed head with folded hands, wooden walking staff) urging him toward a clear moonlit mountain path on the right. Beside Dhritarashtra stand calm blindfolded Gandhari and serene Mother Kunti in quiet resolve. Devotional oil realism, zero fear or horror, strictly four people total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-flame.jpg",
+      "refs": ["gandhari", "kunti", "oil_style_master"],
+      "cast": ["Aged Dhritarashtra", "Blindfolded Gandhari", "Mother Kunti"],
+      "expected_people_count": 3,
+      "forbid": ["gore", "pain", "horror", "burns", "smoke choking", "text"],
+      "scene": "Deeply sacred, transcendent twilight oil painting in a quiet forest grove facing the eastern horizon. Seated peacefully side by side in lotus meditation posture on a grassy rise are aged white-bearded Dhritarashtra, blindfolded Gandhari, and silver-haired Mother Kunti in simple ochre robes, their faces completely serene and glowing with calm devotion. Encircling the forest clearing at a respectful distance is a soft, luminous, painterly ring of warm golden-saffron sacred flame and drifting golden embers rising like temple lamps into the twilight sky. Pure spiritual serenity, zero horror or harm, strictly three people total.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-ascent.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Three Luminous Golden Light Forms Ascending"],
+      "expected_people_count": 3,
+      "forbid": ["gore", "horror", "skulls", "neon CGI", "text"],
+      "scene": "Breathtaking devotional night sky above misty Himalayan pine forests and the silver-winding Ganga below. Rising gracefully from the quiet woodland toward the vast star-filled indigo heavens are three soft, radiant, painterly streams of golden-white light carrying gentle translucent celestial silhouettes of the three elders crowned in lotus radiance, surrounded by drifting golden petals and warm stardust. Classical Raja Ravi Varma mythic oil brushwork, deeply peaceful and uplifting.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-himalaya.jpg",
+      "refs": ["oil_style_master"],
+      "cast": ["Sanjaya"],
+      "expected_people_count": 1,
+      "forbid": ["weapons", "soldiers", "crowd", "blood", "text"],
+      "scene": "Sweeping dawn vista of high silver-snowed Himalayan mountain peaks glowing rose-gold above pine-clad ridges and drifting valley clouds. On a winding stone mountain trail in the foreground stands faithful Sanjaya alone (simple ochre ascetic wrap, gray-streaked beard, wooden walking staff, strictly 2 arms), pausing to bow reverently with joined palms toward the distant golden valley before continuing upward into the quiet snows. Only Sanjaya is present.",
+      "stage_mode": "supergrok_direct"
+    },
+    {
+      "file": "plate-ganga.jpg",
+      "refs": ["pandavas", "oil_style_master"],
+      "cast": ["Five Pandavas"],
+      "expected_people_count": 5,
+      "forbid": ["weapons", "armor", "crowns", "blood", "text"],
+      "scene": "Luminous rose-gold sunrise along the wide, shimmering banks of the sacred Ganga with floating marigold petals and small earthen oil lamps drifting on the calm water. Standing ankle-deep in the sunlit shallows in simple unadorned cream-white dhotis (no crowns, no armor, strictly 2 arms each) are the exact Five Pandava brothers (Yudhishthira in front, flanked by Bhima, Arjuna, Nakula, and Sahadeva), lifting cupped handfuls of glistening river water toward the rising sun in loving tarpana tribute. Strictly five men total.",
+      "stage_mode": "hybrid_i2i"
+    },
+    {
+      "file": "plate-peace.jpg",
+      "refs": ["pandavas", "yudhishthira", "oil_style_master"],
+      "cast": ["Sage Narada", "Five Pandavas"],
+      "expected_people_count": 6,
+      "forbid": ["weapons", "warfare", "blood", "text"],
+      "scene": "Clear, radiant golden morning on the grassy riverbank overlooking the calm silver Ganga and distant Hastinapura spires. On the left, celestial Sage Narada (saffron-and-white robes, wooden veena slung gently across his back, warm radiant smile) raises one hand in peaceful benediction. Facing him in calm reverence stand King Yudhishthira and his four brothers (Bhima, Arjuna, Nakula, Sahadeva — five brothers total in simple cream-white royal dhotis, unarmed) bowing with joined palms beneath a bright tranquil morning sky. Strictly six people total.",
+      "stage_mode": "hybrid_i2i"
+    }
+  ]
+}

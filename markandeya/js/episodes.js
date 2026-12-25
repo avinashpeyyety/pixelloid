@@ -62,10 +62,11 @@ export const EPISODES = [
     title: "Mahishasuramardini",
     sanskrit: "महिषासुरमर्दिनी",
     chapter: "Devī Māhātmyam · Chapter 3",
-    duration: "",
-    status: "planned",
+    duration: "~118s",
+    status: "live",
     blurb:
       "Buffalo, lion, elephant, warrior — Mahisha changes shape again and again, until the Devi stills him with her trident.",
+    play: "play.html?ep=05",
   },
   {
     id: "06",

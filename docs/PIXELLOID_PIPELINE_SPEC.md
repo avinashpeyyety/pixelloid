@@ -109,3 +109,36 @@ Because AGY's built-in browser sandbox blocks saving raw binary `blob:` download
 3. **GrokBot Edge Download & Handoff:** GrokBot fetches each raw native `1728 × 1152` JPEG via the user's signed-in Edge session, writes them into `drop_dir` (or `~/Downloads/pixelloid-raw/`), and replies confirming `N/N` files landed.
 4. **AGY Ingest, QA & Ship:** AGY verifies `width >= 1536` on every file, installs directly into `episodes/<ep>/stills/` (compositing `teak-lotus-frame.png` if needed), refreshes `poster.jpg` & 16:9 thumbs, runs `install_review.py`, syncs Nomad (`--exclude='*.html'` + `offline_audit.py`), and pushes to GitHub `origin/main`.
 5. **Fallback (if Edge relay is unavailable):** AGY outputs a 1-shot authenticated `fetch()` DevTools console snippet for the user to paste once on `grok.com` in Edge, saving all native JPEGs to `~/Downloads/` in ~10 seconds.
+
+---
+
+## 9. Unified Pipeline Orchestrator + Per-Segment Templates (`tools/pixelloid_pipeline.py`)
+
+To iterate cleanly across all four Pixelloid segments without flattening their distinct visual/audio templates, a shared top-level orchestrator (`tools/pixelloid_pipeline.py`, stdlib Python 3 only) reads a declarative segment registry (`tools/segments.json`) and exposes one uniform CLI for every segment.
+
+### 9.1 Segment Registry (`tools/segments.json`)
+
+| Segment ID | Series | Repo & Path | Unique Template (Never Flattened) | Delegated Tools |
+|---|---|---|---|---|
+| `mahabharata` | **Bharata** (*Mahabharata*) | `pixelloid/mahabharata` | `oil_painted_2k_teak_lotus` — 1728×1152 (3:2) oil plates, carved teakwood lotus border, Orion narration + WebAudio raga | `install_review.py`, `stills_review.py`, `logic_review.py`, `run_episode.py` |
+| `markandeya` | **Purana** (*Markandeya Purana*) | `pixelloid/markandeya` | `oil_painted_2k_teak_lotus` — 1728×1152 (3:2) oil plates, carved teakwood lotus border, devotional zero-gore, Orion + WebAudio raga | `install_review.py`, `stills_review.py`, `logic_review.py`, `run_episode.py` |
+| `shivaji` | **Shivaji** (*Chhatrapati Shivaji Maharaj*) | `pixelloid/shivaji` | `sketchbook_draw_on_chronicle` — sketchbook draw-on animation, monochrome ink + selective color (no teal/gold), MP4 + WebVTT | `run_episode.py`, `build_episode.py`, `make_captions.py` |
+| `chacha` | **Chacha** (*Chacha Chaudhary*) | `../pixelloid-kids/chacha-chaudhary` | `kids_comic_strip_json_player` — 1980s Diamond Comics 16:9 panels, overlay speech bubbles, JSON segment loader + `player.js` | `verify_panels.py` + deterministic 16:9 / `cast-locks.json` checks |
+
+### 9.2 Shared Stages vs. Segment-Specific Internals
+
+- **Shared CLI (`tools/pixelloid_pipeline.py`):**
+  ```bash
+  python3 tools/pixelloid_pipeline.py <status|plan|validate|build|install|sync-nomad> \
+    [--segment <name>|--all] [--episode <slug>] [--all-episodes] [--dry-run|--apply] [--json]
+  ```
+  - `status` / `plan`: lists shipped episodes, identifies the next episode number/slug, displays each segment's template and required gates, and checks Nomad mirror presence.
+  - `validate`: strictly read-only (never writes files); runs stdlib structural/resolution checks and delegates to each segment's own review scripts.
+  - `build` / `install`: delegates to each segment's own builder/installer (`--dry-run` by default; requires `--apply` to execute mutating steps).
+  - `sync-nomad`: `rsync`s each segment to `~/Nomad/apps/pixelloid/<seg>` (or `~/Nomad/apps/pixelloid-kids/chacha-chaudhary` for Chacha) and runs `~/Nomad/shared/offline_audit.py` (`--dry-run` by default; requires `--apply`).
+- **What Stays Segment-Specific:** Every segment owns its own art direction, aspect ratio, border/frame treatment, audio/narration engine, player HTML/JS/CSS, and QA gate scripts. The orchestrator never converts or merges segment formats.
+
+### 9.3 Standing Iteration Rule ("iterate on pixelloid")
+
+- **"iterate on pixelloid"** means: add **1 new episode** to each of **Bharata** (`mahabharata`), **Purana** (`markandeya`), **Shivaji** (`shivaji`), and **Chacha** (`../pixelloid-kids/chacha-chaudhary`) via the AGY CLI (`agy --model gemini-4-neon-medium`) using this shared pipeline (`plan` → author/render per segment template → `validate --all` → `build --all --apply` → `sync-nomad --all --apply`).
+- Always preserve shipped episode media and locked Orion narration audio; images are generated via consumer SuperGrok in the browser (never paid xAI image APIs).
